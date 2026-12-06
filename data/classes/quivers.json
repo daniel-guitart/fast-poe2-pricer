@@ -1,0 +1,194 @@
+{
+  "schema": "poe2-fastsell/1",
+  "id": "quivers",
+  "label": "Quivers",
+  "ee2Categories": [
+    "Quiver"
+  ],
+  "classMult": {
+    "d1_3": 0.7,
+    "d4_10": 0.6,
+    "d11p": 0.5
+  },
+  "classMultWhy": "Bow builds only; putrefaction target #5 (Viking0071).",
+  "affixLimits": {
+    "prefix": 3,
+    "suffix": 3
+  },
+  "stats": {
+    "Adds # to # Physical Damage to Attacks": {
+      "pseudo": "flatPhys",
+      "side": "prefix"
+    },
+    "Adds # to # Fire damage to Attacks": {
+      "pseudo": "flatFire",
+      "side": "prefix"
+    },
+    "Adds # to # Cold damage to Attacks": {
+      "pseudo": "flatCold",
+      "side": "prefix"
+    },
+    "Adds # to # Lightning damage to Attacks": {
+      "pseudo": "flatLightning",
+      "side": "prefix"
+    },
+    "# to Strength": {
+      "pseudo": "attributes",
+      "side": "suffix"
+    },
+    "# to Dexterity": {
+      "pseudo": "attributes",
+      "side": "suffix"
+    },
+    "# to Intelligence": {
+      "pseudo": "attributes",
+      "side": "suffix"
+    },
+    "# to all Attributes": {
+      "pseudo": "attributes",
+      "factor": 3,
+      "side": "suffix"
+    },
+    "# to Level of all Projectile Skills": {
+      "pseudo": "projLevels",
+      "side": "suffix"
+    },
+    "#% increased Critical Hit Chance for Attacks": {
+      "pseudo": "critChance",
+      "side": "suffix"
+    },
+    "#% increased Critical Damage Bonus for Attack Damage": {
+      "pseudo": "critDmg",
+      "side": "suffix"
+    },
+    "#% increased Attack Speed": {
+      "pseudo": "attackSpeed",
+      "side": "suffix"
+    },
+    "#% increased Damage with Bow Skills": {
+      "pseudo": "bowDmg",
+      "side": "prefix"
+    },
+    "#% increased Projectile Speed": {
+      "pseudo": "projSpeed",
+      "side": "prefix"
+    },
+    "# to Accuracy Rating": {
+      "pseudo": "accuracy",
+      "side": "prefix"
+    }
+  },
+  "pseudo": {
+    "flatPhys": {
+      "floor": 6,
+      "cap": 25.5,
+      "note": "avg; top tier (ilvl 75) 12-19 to 22-32"
+    },
+    "flatFire": {
+      "floor": 10,
+      "cap": 37,
+      "note": "avg; top tier (ilvl 75) 25-29 to 37-45"
+    },
+    "flatCold": {
+      "floor": 9,
+      "cap": 30.5
+    },
+    "flatLightning": {
+      "floor": 12,
+      "cap": 37.5
+    },
+    "flatEleBest": {
+      "derived": "max",
+      "of": [
+        "flatFire",
+        "flatCold",
+        "flatLightning"
+      ],
+      "note": "buyers search one element"
+    },
+    "attributes": {
+      "floor": 10,
+      "cap": 33
+    },
+    "projLevels": {
+      "floor": 0,
+      "cap": 1
+    },
+    "critChance": {
+      "floor": 15,
+      "cap": 38
+    },
+    "critDmg": {
+      "floor": 15,
+      "cap": 39
+    },
+    "attackSpeed": {
+      "floor": 5,
+      "cap": 16
+    },
+    "bowDmg": {
+      "floor": 20,
+      "cap": 59
+    },
+    "projSpeed": {
+      "floor": 15,
+      "cap": 46
+    },
+    "accuracy": {
+      "floor": 150,
+      "cap": 550
+    }
+  },
+  "archetypes": [
+    {
+      "id": "bow",
+      "label": "Bow quiver",
+      "gate": {
+        "anyOf": [
+          {
+            "pseudo": "flatPhys",
+            "minQ": 0.4
+          },
+          {
+            "pseudo": "flatEleBest",
+            "minQ": 0.4
+          },
+          {
+            "pseudo": "projLevels",
+            "minQ": 0.9
+          },
+          {
+            "pseudo": "bowDmg",
+            "minQ": 0.5
+          }
+        ]
+      },
+      "weights": {
+        "flatPhys": 20,
+        "flatEleBest": 15,
+        "projLevels": 15,
+        "critChance": 12,
+        "critDmg": 10,
+        "attackSpeed": 10,
+        "bowDmg": 10,
+        "projSpeed": 4,
+        "attributes": 4
+      },
+      "priceMult": 1.0,
+      "confidence": "low"
+    }
+  ],
+  "bases": {},
+  "whiteBases": {
+    "minIlvl": 75,
+    "bases": [],
+    "fair": {
+      "d1_3": 0,
+      "d4_10": 0,
+      "d11p": 0
+    }
+  },
+  "guideNotes": [
+    "Top flat damage at ilvl 75 (map tier 11)."
+  ]
+}

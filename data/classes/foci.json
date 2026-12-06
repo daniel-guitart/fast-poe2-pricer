@@ -1,0 +1,241 @@
+{
+  "schema": "poe2-fastsell/1",
+  "id": "foci",
+  "label": "Foci",
+  "ee2Categories": [
+    "Focus"
+  ],
+  "classMult": {
+    "d1_3": 0.6,
+    "d4_10": 0.5,
+    "d11p": 0.5
+  },
+  "classMultWhy": "Off-hand for casters; tier 3 (MisoxShiru). Not covered in detail.",
+  "affixLimits": {
+    "prefix": 3,
+    "suffix": 3
+  },
+  "stats": {
+    "# to maximum Mana": {
+      "pseudo": "mana",
+      "side": "prefix"
+    },
+    "#% to Fire Resistance": {
+      "pseudo": "eleRes",
+      "side": "suffix"
+    },
+    "#% to Cold Resistance": {
+      "pseudo": "eleRes",
+      "side": "suffix"
+    },
+    "#% to Lightning Resistance": {
+      "pseudo": "eleRes",
+      "side": "suffix"
+    },
+    "#% to all Elemental Resistances": {
+      "pseudo": "eleRes",
+      "factor": 3,
+      "side": "suffix"
+    },
+    "#% to Fire and Cold Resistances": {
+      "pseudo": "eleRes",
+      "factor": 2,
+      "side": "implicit"
+    },
+    "#% to Cold and Lightning Resistances": {
+      "pseudo": "eleRes",
+      "factor": 2,
+      "side": "implicit"
+    },
+    "#% to Fire and Lightning Resistances": {
+      "pseudo": "eleRes",
+      "factor": 2,
+      "side": "implicit"
+    },
+    "#% to Chaos Resistance": {
+      "pseudo": "chaosRes",
+      "side": "suffix"
+    },
+    "# to Strength": {
+      "pseudo": "attributes",
+      "side": "suffix"
+    },
+    "# to Dexterity": {
+      "pseudo": "attributes",
+      "side": "suffix"
+    },
+    "# to Intelligence": {
+      "pseudo": "attributes",
+      "side": "suffix"
+    },
+    "# to all Attributes": {
+      "pseudo": "attributes",
+      "factor": 3,
+      "side": "suffix"
+    },
+    "# to maximum Energy Shield": {
+      "pseudo": "esFlat",
+      "side": "prefix"
+    },
+    "#% increased Energy Shield": {
+      "pseudo": "esPct",
+      "side": "prefix"
+    },
+    "#% increased Spell Damage": {
+      "pseudo": "spellDmg",
+      "side": "prefix"
+    },
+    "#% increased Fire Damage": {
+      "pseudo": "spellDmg",
+      "side": "prefix"
+    },
+    "#% increased Cold Damage": {
+      "pseudo": "spellDmg",
+      "side": "prefix"
+    },
+    "#% increased Lightning Damage": {
+      "pseudo": "spellDmg",
+      "side": "prefix"
+    },
+    "#% increased Chaos Damage": {
+      "pseudo": "spellDmg",
+      "side": "prefix"
+    },
+    "# to Level of all Spell Skills": {
+      "pseudo": "spellLevels",
+      "side": "suffix"
+    },
+    "#% increased Cast Speed": {
+      "pseudo": "castSpeed",
+      "side": "suffix"
+    },
+    "#% increased Critical Hit Chance for Spells": {
+      "pseudo": "spellCrit",
+      "side": "suffix"
+    },
+    "#% increased Critical Spell Damage Bonus": {
+      "pseudo": "critSpellDmg",
+      "side": "suffix"
+    }
+  },
+  "pseudo": {
+    "eleRes": {
+      "floor": 20,
+      "cap": 100,
+      "note": "total elemental resistance incl. implicits, like the trade pseudo"
+    },
+    "chaosRes": {
+      "floor": 5,
+      "cap": 27
+    },
+    "attributes": {
+      "floor": 10,
+      "cap": 70
+    },
+    "mana": {
+      "floor": 50,
+      "cap": 164
+    },
+    "esFlat": {
+      "floor": 30,
+      "cap": 90
+    },
+    "esPct": {
+      "floor": 40,
+      "cap": 100
+    },
+    "spellDmg": {
+      "floor": 30,
+      "cap": 89,
+      "agg": "max"
+    },
+    "spellLevels": {
+      "floor": 0,
+      "cap": 2
+    },
+    "castSpeed": {
+      "floor": 10,
+      "cap": 32
+    },
+    "spellCrit": {
+      "floor": 30,
+      "cap": 59
+    },
+    "critSpellDmg": {
+      "floor": 15,
+      "cap": 34
+    }
+  },
+  "archetypes": [
+    {
+      "id": "caster",
+      "label": "Caster focus",
+      "gate": {
+        "anyOf": [
+          {
+            "pseudo": "spellLevels",
+            "minQ": 0.5
+          },
+          {
+            "pseudo": "spellDmg",
+            "minQ": 0.5
+          }
+        ]
+      },
+      "weights": {
+        "spellLevels": 20,
+        "spellDmg": 22,
+        "castSpeed": 12,
+        "spellCrit": 8,
+        "critSpellDmg": 6,
+        "eleRes": 12,
+        "esFlat": 6,
+        "esPct": 6,
+        "attributes": 4,
+        "mana": 4
+      },
+      "priceMult": 1.0,
+      "confidence": "low"
+    },
+    {
+      "id": "defense",
+      "label": "Energy shield / resistance focus",
+      "gate": {
+        "anyOf": [
+          {
+            "pseudo": "esPct",
+            "minQ": 0.5
+          },
+          {
+            "pseudo": "eleRes",
+            "minQ": 0.4
+          }
+        ]
+      },
+      "weights": {
+        "esPct": 25,
+        "esFlat": 20,
+        "eleRes": 30,
+        "chaosRes": 10,
+        "attributes": 15
+      },
+      "priceMult": 0.3,
+      "confidence": "low"
+    }
+  ],
+  "bases": {},
+  "whiteBases": {
+    "minIlvl": 82,
+    "requires": "exceptional",
+    "bases": "any",
+    "fair": {
+      "d1_3": 0.2,
+      "d4_10": 0.15,
+      "d11p": 0.1
+    },
+    "confidence": "low"
+  },
+  "guideNotes": [
+    "Not covered by the videos; values follow the general rules (key mod first, bigger number better)."
+  ]
+}

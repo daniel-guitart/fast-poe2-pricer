@@ -1,0 +1,259 @@
+{
+  "schema": "poe2-fastsell/1",
+  "id": "timelost_jewels",
+  "label": "Time-Lost jewels",
+  "ee2Categories": [
+    "Jewel"
+  ],
+  "appliesToBases": [
+    "Time-Lost Ruby",
+    "Time-Lost Emerald",
+    "Time-Lost Sapphire",
+    "Time-Lost Diamond"
+  ],
+  "classMult": {
+    "d1_3": 1.0,
+    "d4_10": 1.0,
+    "d11p": 1.0
+  },
+  "classMultWhy": "Own price bands (below) anchored to Zen_M's sales.",
+  "affixLimits": {
+    "prefix": 2,
+    "suffix": 2
+  },
+  "scoringNote": "Radius first: medium radius fails every gate. Each valued suffix counts as its roll quality (0-1) inside its own range; two max-rolled valued suffixes = 2.",
+  "stats": {
+    "Upgrades Radius to #": {
+      "pseudo": "radius",
+      "side": "prefix",
+      "note": "EE2 value: 1 Medium, 2 Large, 3 Very Large"
+    },
+    "#% increased Effect of Small Passive Skills in Radius": {
+      "pseudo": "goodSuffixes",
+      "side": "suffix",
+      "normalize": [
+        15,
+        25
+      ]
+    },
+    "#% increased Effect of Notable Passive Skills in Radius": {
+      "pseudo": "goodSuffixes",
+      "side": "suffix",
+      "normalize": [
+        15,
+        25
+      ]
+    },
+    "Notable Passive Skills in Radius also grant #% increased Critical Hit Chance": {
+      "pseudo": "goodSuffixes",
+      "side": "suffix",
+      "normalize": [
+        3,
+        7
+      ]
+    },
+    "Notable Passive Skills in Radius also grant #% increased Critical Hit Chance for Spells": {
+      "pseudo": "goodSuffixes",
+      "side": "suffix",
+      "normalize": [
+        3,
+        7
+      ]
+    },
+    "Notable Passive Skills in Radius also grant #% increased Critical Hit Chance for Attacks": {
+      "pseudo": "goodSuffixes",
+      "side": "suffix",
+      "normalize": [
+        3,
+        7
+      ]
+    },
+    "Notable Passive Skills in Radius also grant #% increased Critical Damage Bonus": {
+      "pseudo": "goodSuffixes",
+      "side": "suffix",
+      "normalize": [
+        5,
+        10
+      ]
+    },
+    "Notable Passive Skills in Radius also grant #% increased Critical Spell Damage Bonus": {
+      "pseudo": "goodSuffixes",
+      "side": "suffix",
+      "normalize": [
+        5,
+        10
+      ]
+    },
+    "Notable Passive Skills in Radius also grant #% increased Critical Damage Bonus for Attack Damage": {
+      "pseudo": "goodSuffixes",
+      "side": "suffix",
+      "normalize": [
+        5,
+        10
+      ]
+    },
+    "Notable Passive Skills in Radius also grant Minions have #% increased Critical Hit Chance": {
+      "pseudo": "minionSuffixes",
+      "side": "suffix",
+      "normalize": [
+        5,
+        10
+      ]
+    },
+    "Notable Passive Skills in Radius also grant Minions have #% increased Critical Damage Bonus": {
+      "pseudo": "minionSuffixes",
+      "side": "suffix",
+      "normalize": [
+        6,
+        12
+      ]
+    }
+  },
+  "pseudo": {
+    "radius": {
+      "floor": 1,
+      "cap": 3
+    },
+    "goodSuffixes": {
+      "floor": 0,
+      "cap": 2,
+      "note": "the 'big four' suffixes (Scorpius): notable crit chance, notable crit damage, small passive effect, notable effect"
+    },
+    "minionSuffixes": {
+      "floor": 0,
+      "cap": 2
+    }
+  },
+  "archetypes": [
+    {
+      "id": "crit",
+      "label": "Crit / passive-effect Time-Lost jewel",
+      "gate": {
+        "allOf": [
+          {
+            "pseudo": "radius",
+            "minValue": 2
+          },
+          {
+            "pseudo": "goodSuffixes",
+            "minValue": 0.3
+          }
+        ]
+      },
+      "weights": {
+        "goodSuffixes": 75,
+        "radius": 25
+      },
+      "priceMult": 1.0,
+      "confidence": "medium",
+      "buyer": "Max rolls sold 3-4x higher than mid rolls with the same mods (Zen_M)"
+    },
+    {
+      "id": "minion",
+      "label": "Minion crit Time-Lost jewel",
+      "gate": {
+        "allOf": [
+          {
+            "pseudo": "radius",
+            "minValue": 2
+          },
+          {
+            "pseudo": "minionSuffixes",
+            "minValue": 0.3
+          }
+        ]
+      },
+      "weights": {
+        "minionSuffixes": 75,
+        "radius": 25
+      },
+      "priceMult": 1.3,
+      "confidence": "medium",
+      "buyer": "Double minion crit sold around 45 div (Zen_M)"
+    }
+  ],
+  "priceBands": [
+    {
+      "id": "vendor",
+      "minScore": 0,
+      "fair": {
+        "d1_3": 0,
+        "d4_10": 0,
+        "d11p": 0
+      }
+    },
+    {
+      "id": "low",
+      "minScore": 25,
+      "fair": {
+        "d1_3": 0.4,
+        "d4_10": 0.3,
+        "d11p": 0.2
+      },
+      "note": "large-radius base with nothing useful: 25-40 ex (Scorpius)"
+    },
+    {
+      "id": "decent",
+      "minScore": 40,
+      "fair": {
+        "d1_3": 5,
+        "d4_10": 4,
+        "d11p": 3
+      },
+      "note": "good suffix but only large radius: ~5 div (Zen_M)"
+    },
+    {
+      "id": "good",
+      "minScore": 55,
+      "fair": {
+        "d1_3": 9,
+        "d4_10": 8,
+        "d11p": 7
+      },
+      "note": "very large + crit pair, mid rolls: 7-8 div; notable effect + crit damage ~10 (Zen_M)"
+    },
+    {
+      "id": "great",
+      "minScore": 80,
+      "fair": {
+        "d1_3": 20,
+        "d4_10": 18,
+        "d11p": 15
+      }
+    },
+    {
+      "id": "top",
+      "minScore": 92,
+      "fair": {
+        "d1_3": 35,
+        "d4_10": 30,
+        "d11p": 25
+      },
+      "manual": true,
+      "note": "max rolls 25-35 div (Zen_M)"
+    }
+  ],
+  "bases": {
+    "Time-Lost Sapphire": {
+      "note": "A maximum energy shield prefix is wanted on Sapphires (Scorpius)"
+    }
+  },
+  "whiteBases": {
+    "minIlvl": 0,
+    "bases": [],
+    "fair": {
+      "d1_3": 0,
+      "d4_10": 0,
+      "d11p": 0
+    }
+  },
+  "guideNotes": [
+    "Prices from Zen_M (Sep 2026) and Scorpius (Jun 2026), 0.5 economy; d1_3 values are a guess (+20%)."
+  ],
+  "exponent": 1.0,
+  "openQuestions": [
+    "Zen_M saw double crit chance (6% + 5%) listed at 25-28 div, far above crit chance + crit damage at similar rolls (7-8 div). The model treats both the same; calibration should check whether crit chance deserves a higher weight."
+  ],
+  "openAffixBonus": false,
+  "openAffixBonusWhy": "Buyers pay for the finished suffixes; an empty jewel slot adds little."
+}

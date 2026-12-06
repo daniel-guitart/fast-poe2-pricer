@@ -1,0 +1,237 @@
+{
+  "schema": "poe2-fastsell/1",
+  "id": "caster_weapons",
+  "label": "Wands and staves",
+  "ee2Categories": [
+    "Wand",
+    "Staff"
+  ],
+  "classMult": {
+    "d1_3": 1.5,
+    "d4_10": 1.5,
+    "d11p": 1.5
+  },
+  "classMultWhy": "Tier 1 slot; + skill levels give every build a large power increase (Woolie).",
+  "affixLimits": {
+    "prefix": 3,
+    "suffix": 3
+  },
+  "stats": {
+    "# to Level of all Spell Skills": {
+      "pseudo": "spellLevels",
+      "side": "suffix",
+      "factor": 1.15,
+      "note": "all spells beats one element"
+    },
+    "# to Level of all Fire Spell Skills": {
+      "pseudo": "spellLevels",
+      "side": "suffix"
+    },
+    "# to Level of all Cold Spell Skills": {
+      "pseudo": "spellLevels",
+      "side": "suffix"
+    },
+    "# to Level of all Lightning Spell Skills": {
+      "pseudo": "spellLevels",
+      "side": "suffix"
+    },
+    "# to Level of all Chaos Spell Skills": {
+      "pseudo": "spellLevels",
+      "side": "suffix"
+    },
+    "# to Level of all Physical Spell Skills": {
+      "pseudo": "spellLevels",
+      "side": "suffix"
+    },
+    "#% increased Spell Damage": {
+      "pseudo": "spellDmg",
+      "side": "prefix"
+    },
+    "#% increased Fire Damage": {
+      "pseudo": "spellDmg",
+      "side": "prefix"
+    },
+    "#% increased Cold Damage": {
+      "pseudo": "spellDmg",
+      "side": "prefix"
+    },
+    "#% increased Lightning Damage": {
+      "pseudo": "spellDmg",
+      "side": "prefix"
+    },
+    "#% increased Chaos Damage": {
+      "pseudo": "spellDmg",
+      "side": "prefix"
+    },
+    "#% increased Cast Speed": {
+      "pseudo": "castSpeed",
+      "side": "suffix"
+    },
+    "#% increased Critical Hit Chance for Spells": {
+      "pseudo": "spellCrit",
+      "side": "suffix"
+    },
+    "#% increased Critical Spell Damage Bonus": {
+      "pseudo": "critSpellDmg",
+      "side": "suffix"
+    },
+    "Gain #% of Damage as Extra Fire Damage": {
+      "pseudo": "gainExtra",
+      "side": "prefix"
+    },
+    "Gain #% of Damage as Extra Cold Damage": {
+      "pseudo": "gainExtra",
+      "side": "prefix"
+    },
+    "Gain #% of Damage as Extra Lightning Damage": {
+      "pseudo": "gainExtra",
+      "side": "prefix"
+    },
+    "# to maximum Mana": {
+      "pseudo": "mana",
+      "side": "prefix"
+    },
+    "# to Intelligence": {
+      "pseudo": "attributes",
+      "side": "suffix"
+    }
+  },
+  "pseudo": {
+    "spellLevels": {
+      "floor": 1,
+      "cap": 5,
+      "agg": "max",
+      "note": "wand: +4 all spells (ilvl 78), +5 one element (ilvl 81)"
+    },
+    "spellDmg": {
+      "floor": 45,
+      "cap": 119,
+      "agg": "max"
+    },
+    "castSpeed": {
+      "floor": 12,
+      "cap": 35
+    },
+    "spellCrit": {
+      "floor": 30,
+      "cap": 73
+    },
+    "critSpellDmg": {
+      "floor": 15,
+      "cap": 39
+    },
+    "gainExtra": {
+      "floor": 13,
+      "cap": 30,
+      "agg": "max"
+    },
+    "mana": {
+      "floor": 50,
+      "cap": 164
+    },
+    "attributes": {
+      "floor": 10,
+      "cap": 33
+    }
+  },
+  "variants": {
+    "Staff": {
+      "pseudo": {
+        "spellLevels": {
+          "floor": 1,
+          "cap": 7,
+          "agg": "max",
+          "note": "staff: +5-6 all spells (78), +7 one element (81)"
+        },
+        "spellDmg": {
+          "floor": 90,
+          "cap": 238,
+          "agg": "max"
+        },
+        "castSpeed": {
+          "floor": 20,
+          "cap": 52
+        },
+        "spellCrit": {
+          "floor": 40,
+          "cap": 109
+        },
+        "critSpellDmg": {
+          "floor": 23,
+          "cap": 59
+        },
+        "gainExtra": {
+          "floor": 26,
+          "cap": 60,
+          "agg": "max"
+        },
+        "mana": {
+          "floor": 100,
+          "cap": 328
+        }
+      }
+    }
+  },
+  "archetypes": [
+    {
+      "id": "caster",
+      "label": "Caster weapon",
+      "gate": {
+        "anyOf": [
+          {
+            "pseudo": "spellLevels",
+            "minQ": 0.4
+          },
+          {
+            "pseudo": "spellDmg",
+            "minQ": 0.5
+          }
+        ]
+      },
+      "weights": {
+        "spellLevels": 35,
+        "spellDmg": 25,
+        "castSpeed": 12,
+        "gainExtra": 10,
+        "spellCrit": 8,
+        "critSpellDmg": 6,
+        "attributes": 4
+      },
+      "priceMult": 1.0,
+      "confidence": "medium",
+      "buyer": "Spell builds; +1 vs +6 on a staff is a huge price gap (Woolie)"
+    }
+  ],
+  "bases": {
+    "Dueling Wand": {
+      "baseMult": 1.3,
+      "note": "Neutral base (rolls every element) + Spellslinger (MisoxShiru)"
+    },
+    "Chiming Staff": {
+      "baseMult": 1.3,
+      "note": "Neutral base + Sigil of Power, wanted even as a swap (MisoxShiru)"
+    },
+    "Reaping Staff": {
+      "baseMult": 1.1,
+      "note": "Grants Reap; honourable mention (MisoxShiru)"
+    }
+  },
+  "whiteBases": {
+    "anyIlvl": true,
+    "bases": [
+      "Dueling Wand",
+      "Chiming Staff"
+    ],
+    "fair": {
+      "d1_3": 0.03,
+      "d4_10": 0.02,
+      "d11p": 0.01
+    },
+    "confidence": "low",
+    "note": "Elemental wands and staves can only roll their own element's lines."
+  },
+  "guideNotes": [
+    "Required level comes from the granted skill, not the 65+ rule (MisoxShiru).",
+    "Perfect Essence of Sorcery only on bases that already rolled high damage (Viking0071)."
+  ]
+}

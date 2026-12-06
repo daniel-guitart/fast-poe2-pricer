@@ -1,0 +1,452 @@
+{
+  "schema": "poe2-fastsell/1",
+  "id": "martial_weapons",
+  "label": "Martial weapons",
+  "ee2Categories": [
+    "Bow",
+    "Crossbow",
+    "Warstaff",
+    "Talisman",
+    "Spear",
+    "One Hand Mace",
+    "Two Hand Mace",
+    "Flail",
+    "Dagger",
+    "One Hand Sword",
+    "Two Hand Sword",
+    "One Hand Axe",
+    "Two Hand Axe"
+  ],
+  "classMult": {
+    "d1_3": 1.5,
+    "d4_10": 1.5,
+    "d11p": 1.5
+  },
+  "classMultWhy": "Tier 1 slot with the highest ceiling (MisoxShiru); value holds all league.",
+  "affixLimits": {
+    "prefix": 3,
+    "suffix": 3
+  },
+  "stats": {
+    "#% increased Physical Damage": {
+      "pseudo": "physPct",
+      "side": "prefix",
+      "note": "the hybrid %phys + accuracy mod adds to this too"
+    },
+    "Adds # to # Physical Damage": {
+      "pseudo": "flatPhys",
+      "side": "prefix"
+    },
+    "Adds # to # Fire Damage": {
+      "pseudo": "flatEle",
+      "side": "prefix"
+    },
+    "Adds # to # Cold Damage": {
+      "pseudo": "flatEle",
+      "side": "prefix"
+    },
+    "Adds # to # Lightning Damage": {
+      "pseudo": "flatEle",
+      "side": "prefix"
+    },
+    "#% increased Elemental Damage with Attacks": {
+      "pseudo": "eleAttackPct",
+      "side": "prefix"
+    },
+    "#% increased Attack Speed": {
+      "pseudo": "attackSpeed",
+      "side": "suffix"
+    },
+    "#% to Critical Hit Chance": {
+      "pseudo": "critChance",
+      "side": "suffix"
+    },
+    "#% to Critical Damage Bonus": {
+      "pseudo": "critDmg",
+      "side": "suffix"
+    },
+    "# to Level of all Melee Skills": {
+      "pseudo": "levels",
+      "side": "suffix"
+    },
+    "# to Level of all Projectile Skills": {
+      "pseudo": "levels",
+      "side": "suffix"
+    },
+    "#% Surpassing chance to fire an additional Arrow": {
+      "pseudo": "extraArrows",
+      "side": "suffix"
+    },
+    "Loads an additional bolt": {
+      "pseudo": "extraBolts",
+      "side": "suffix"
+    },
+    "# to Accuracy Rating": {
+      "pseudo": "accuracy",
+      "side": "prefix"
+    },
+    "# to Strength": {
+      "pseudo": "attributes",
+      "side": "suffix"
+    },
+    "# to Dexterity": {
+      "pseudo": "attributes",
+      "side": "suffix"
+    },
+    "# to Intelligence": {
+      "pseudo": "attributes",
+      "side": "suffix"
+    },
+    "# to all Attributes": {
+      "pseudo": "attributes",
+      "factor": 3,
+      "side": "suffix"
+    }
+  },
+  "pseudo": {
+    "flatPhys": {
+      "floor": 12,
+      "cap": 52.5,
+      "note": "avg; top (ilvl 75) 26-39 to 44-66"
+    },
+    "flatEle": {
+      "floor": 40,
+      "cap": 200,
+      "note": "sum of elemental avgs; top fire (ilvl 81) 88-101 to 133-154"
+    },
+    "eleAttackPct": {
+      "floor": 30,
+      "cap": 100
+    },
+    "physPct": {
+      "floor": 85,
+      "cap": 250,
+      "note": "top %phys 170-179 (ilvl 82) + hybrid 75-79"
+    },
+    "attackSpeed": {
+      "floor": 8,
+      "cap": 28
+    },
+    "critChance": {
+      "floor": 1.5,
+      "cap": 5
+    },
+    "critDmg": {
+      "floor": 10,
+      "cap": 25
+    },
+    "levels": {
+      "floor": 0,
+      "cap": 5
+    },
+    "extraArrows": {
+      "floor": 25,
+      "cap": 200
+    },
+    "extraBolts": {
+      "floor": 0,
+      "cap": 2
+    },
+    "accuracy": {
+      "floor": 150,
+      "cap": 650
+    },
+    "attributes": {
+      "floor": 10,
+      "cap": 33
+    }
+  },
+  "variants": {
+    "Bow": {
+      "pseudo": {
+        "flatPhys": {
+          "floor": 12,
+          "cap": 52.5,
+          "note": "avg; top (ilvl 75) 26-39 to 44-66"
+        },
+        "flatEle": {
+          "floor": 40,
+          "cap": 200,
+          "note": "sum of elemental avgs; top fire (ilvl 81) 88-101 to 133-154"
+        },
+        "eleAttackPct": {
+          "floor": 30,
+          "cap": 100
+        },
+        "attackSpeed": {
+          "floor": 5,
+          "cap": 19
+        },
+        "levels": {
+          "floor": 0,
+          "cap": 4
+        }
+      },
+      "weightsAdd": {
+        "extraArrows": 12
+      },
+      "note": "Surpassing extra arrow is a bow-only premium suffix"
+    },
+    "Crossbow": {
+      "pseudo": {
+        "flatPhys": {
+          "floor": 18,
+          "cap": 74.5,
+          "note": "avg; top (ilvl 75) 37-55 to 63-94"
+        },
+        "flatEle": {
+          "floor": 60,
+          "cap": 300,
+          "note": "sum of elemental avgs; top fire (ilvl 81) 135-156 to 205-236"
+        },
+        "eleAttackPct": {
+          "floor": 40,
+          "cap": 139
+        },
+        "attackSpeed": {
+          "floor": 5,
+          "cap": 19
+        }
+      },
+      "weightsAdd": {
+        "extraBolts": 10
+      }
+    },
+    "Warstaff": {
+      "pseudo": {
+        "flatPhys": {
+          "floor": 18,
+          "cap": 74.5,
+          "note": "avg; top (ilvl 75) 37-55 to 63-94"
+        },
+        "flatEle": {
+          "floor": 60,
+          "cap": 300,
+          "note": "sum of elemental avgs; top fire (ilvl 81) 135-156 to 205-236"
+        },
+        "eleAttackPct": {
+          "floor": 40,
+          "cap": 139
+        }
+      },
+      "note": "Quarterstaves"
+    },
+    "Talisman": {
+      "pseudo": {
+        "flatPhys": {
+          "floor": 18,
+          "cap": 74.5,
+          "note": "avg; top (ilvl 75) 37-55 to 63-94"
+        },
+        "flatEle": {
+          "floor": 60,
+          "cap": 300,
+          "note": "sum of elemental avgs; top fire (ilvl 81) 135-156 to 205-236"
+        },
+        "eleAttackPct": {
+          "floor": 40,
+          "cap": 139
+        }
+      }
+    },
+    "Two Hand Mace": {
+      "pseudo": {
+        "flatPhys": {
+          "floor": 18,
+          "cap": 74.5,
+          "note": "avg; top (ilvl 75) 37-55 to 63-94"
+        },
+        "flatEle": {
+          "floor": 60,
+          "cap": 300,
+          "note": "sum of elemental avgs; top fire (ilvl 81) 135-156 to 205-236"
+        },
+        "eleAttackPct": {
+          "floor": 40,
+          "cap": 139
+        }
+      },
+      "weightsAdd": {
+        "attackSpeed": -6
+      },
+      "note": "Slam builds value hit size over attack speed (Woolie)"
+    },
+    "Two Hand Sword": {
+      "pseudo": {
+        "flatPhys": {
+          "floor": 18,
+          "cap": 74.5,
+          "note": "avg; top (ilvl 75) 37-55 to 63-94"
+        },
+        "flatEle": {
+          "floor": 60,
+          "cap": 300,
+          "note": "sum of elemental avgs; top fire (ilvl 81) 135-156 to 205-236"
+        },
+        "eleAttackPct": {
+          "floor": 40,
+          "cap": 139
+        }
+      },
+      "confidence": "none",
+      "note": "poe2db shows placeholder data in 0.5; probably not obtainable"
+    },
+    "Two Hand Axe": {
+      "pseudo": {
+        "flatPhys": {
+          "floor": 18,
+          "cap": 74.5,
+          "note": "avg; top (ilvl 75) 37-55 to 63-94"
+        },
+        "flatEle": {
+          "floor": 60,
+          "cap": 300,
+          "note": "sum of elemental avgs; top fire (ilvl 81) 135-156 to 205-236"
+        },
+        "eleAttackPct": {
+          "floor": 40,
+          "cap": 139
+        }
+      },
+      "confidence": "none",
+      "note": "probably not obtainable in 0.5"
+    },
+    "Spear": {
+      "pseudo": {
+        "flatPhys": {
+          "floor": 12,
+          "cap": 52.5,
+          "note": "avg; top (ilvl 75) 26-39 to 44-66"
+        },
+        "flatEle": {
+          "floor": 40,
+          "cap": 200,
+          "note": "sum of elemental avgs; top fire (ilvl 81) 88-101 to 133-154"
+        },
+        "eleAttackPct": {
+          "floor": 30,
+          "cap": 100
+        },
+        "levels": {
+          "floor": 0,
+          "cap": 4
+        }
+      }
+    },
+    "One Hand Mace": {
+      "pseudo": {
+        "flatPhys": {
+          "floor": 12,
+          "cap": 52.5,
+          "note": "avg; top (ilvl 75) 26-39 to 44-66"
+        },
+        "flatEle": {
+          "floor": 40,
+          "cap": 200,
+          "note": "sum of elemental avgs; top fire (ilvl 81) 88-101 to 133-154"
+        },
+        "eleAttackPct": {
+          "floor": 30,
+          "cap": 100
+        },
+        "levels": {
+          "floor": 0,
+          "cap": 4
+        }
+      }
+    },
+    "Flail": {
+      "confidence": "none",
+      "note": "poe2db weights are all 1 in 0.5: not in the drop pool"
+    },
+    "Dagger": {
+      "confidence": "none",
+      "note": "probably not obtainable in 0.5"
+    },
+    "One Hand Sword": {
+      "confidence": "none",
+      "note": "probably not obtainable in 0.5"
+    },
+    "One Hand Axe": {
+      "confidence": "none",
+      "note": "probably not obtainable in 0.5"
+    }
+  },
+  "archetypes": [
+    {
+      "id": "physical",
+      "label": "Physical weapon",
+      "gate": {
+        "anyOf": [
+          {
+            "pseudo": "physPct",
+            "minQ": 0.3
+          },
+          {
+            "pseudo": "flatPhys",
+            "minQ": 0.5
+          }
+        ]
+      },
+      "weights": {
+        "physPct": 30,
+        "flatPhys": 25,
+        "attackSpeed": 12,
+        "critChance": 12,
+        "critDmg": 6,
+        "levels": 10,
+        "accuracy": 2,
+        "attributes": 3
+      },
+      "priceMult": 1.0,
+      "confidence": "medium",
+      "buyer": "Physical attack builds; crit is the main scaling stat for most martial weapons (MisoxShiru)"
+    },
+    {
+      "id": "elemental",
+      "label": "Elemental weapon",
+      "gate": {
+        "anyOf": [
+          {
+            "pseudo": "flatEle",
+            "minQ": 0.4
+          }
+        ]
+      },
+      "weights": {
+        "flatEle": 35,
+        "attackSpeed": 15,
+        "eleAttackPct": 12,
+        "critChance": 12,
+        "critDmg": 6,
+        "levels": 15,
+        "attributes": 5
+      },
+      "priceMult": 1.0,
+      "confidence": "medium",
+      "buyer": "Two high elemental flats + attack speed sells (Woolie)"
+    }
+  ],
+  "bases": {
+    "Gemini Bow": {
+      "baseMult": 1.2,
+      "note": "Implicit 50% surpassing chance for an extra arrow (MisoxShiru)"
+    }
+  },
+  "whiteBases": {
+    "minIlvl": 82,
+    "requires": "exceptional",
+    "bases": "any",
+    "fair": {
+      "d1_3": 0.5,
+      "d4_10": 0.4,
+      "d11p": 0.3
+    },
+    "confidence": "low"
+  },
+  "guideNotes": [
+    "Martial weapons need ilvl 82 for top % physical; near-max flat damage at ilvl 75.",
+    "Do not putrefy weapons (Viking0071).",
+    "Future upgrade: score on DPS. EE2 already computes weapon DPS (ParsedItem weaponPHYSICAL, weaponELEMENTAL, weaponAS, weaponCRIT)."
+  ]
+}

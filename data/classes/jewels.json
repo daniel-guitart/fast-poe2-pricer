@@ -1,0 +1,386 @@
+{
+  "schema": "poe2-fastsell/1",
+  "id": "jewels",
+  "label": "Jewels (Ruby, Emerald, Sapphire, Diamond)",
+  "ee2Categories": [
+    "Jewel"
+  ],
+  "appliesToBases": [
+    "Ruby",
+    "Emerald",
+    "Sapphire",
+    "Diamond"
+  ],
+  "classMult": {
+    "d1_3": 1.0,
+    "d4_10": 1.0,
+    "d11p": 1.0
+  },
+  "classMultWhy": "Own price bands (below) anchored to Conner Converse's prices.",
+  "affixLimits": {
+    "prefix": 2,
+    "suffix": 2
+  },
+  "scoringNote": "Jewel mods have one tier and no item level gate (poe2db). Each mod counts as its roll quality inside its own range (0 = worst roll, 1 = best), set by 'normalize'. Pseudo values are sums of those qualities.",
+  "stats": {
+    "#% increased Critical Hit Chance": {
+      "pseudo": "critSuffixes",
+      "side": "suffix",
+      "normalize": [
+        5,
+        15
+      ]
+    },
+    "#% increased Critical Hit Chance for Spells": {
+      "pseudo": "critSuffixes",
+      "side": "suffix",
+      "normalize": [
+        5,
+        15
+      ]
+    },
+    "#% increased Critical Hit Chance for Attacks": {
+      "pseudo": "critSuffixes",
+      "side": "suffix",
+      "normalize": [
+        6,
+        16
+      ]
+    },
+    "#% increased Critical Damage Bonus": {
+      "pseudo": "critSuffixes",
+      "side": "suffix",
+      "normalize": [
+        10,
+        20
+      ]
+    },
+    "#% increased Critical Spell Damage Bonus": {
+      "pseudo": "critSuffixes",
+      "side": "suffix",
+      "normalize": [
+        10,
+        20
+      ]
+    },
+    "#% increased Critical Damage Bonus for Attack Damage": {
+      "pseudo": "critSuffixes",
+      "side": "suffix",
+      "normalize": [
+        10,
+        20
+      ]
+    },
+    "Minions have #% increased Critical Hit Chance": {
+      "pseudo": "minionSuffixes",
+      "side": "suffix",
+      "normalize": [
+        10,
+        20
+      ]
+    },
+    "Minions have #% increased Critical Damage Bonus": {
+      "pseudo": "minionSuffixes",
+      "side": "suffix",
+      "normalize": [
+        15,
+        25
+      ]
+    },
+    "Minions have #% increased Attack and Cast Speed": {
+      "pseudo": "minionSuffixes",
+      "side": "suffix",
+      "normalize": [
+        2,
+        4
+      ]
+    },
+    "#% increased Attack Speed": {
+      "pseudo": "speed",
+      "side": "suffix",
+      "normalize": [
+        2,
+        4
+      ]
+    },
+    "#% increased Cast Speed": {
+      "pseudo": "speed",
+      "side": "suffix",
+      "normalize": [
+        2,
+        4
+      ]
+    },
+    "#% to Maximum Fire Resistance": {
+      "pseudo": "utilitySuffix",
+      "side": "suffix",
+      "normalize": [
+        0,
+        1
+      ]
+    },
+    "#% to Maximum Cold Resistance": {
+      "pseudo": "utilitySuffix",
+      "side": "suffix",
+      "normalize": [
+        0,
+        1
+      ]
+    },
+    "#% to Maximum Lightning Resistance": {
+      "pseudo": "utilitySuffix",
+      "side": "suffix",
+      "normalize": [
+        0,
+        1
+      ]
+    },
+    "#% increased Movement Speed": {
+      "pseudo": "utilitySuffix",
+      "side": "suffix",
+      "normalize": [
+        0,
+        2
+      ]
+    },
+    "#% increased Spell Damage": {
+      "pseudo": "dmgPrefix",
+      "side": "prefix",
+      "normalize": [
+        5,
+        15
+      ]
+    },
+    "#% increased Elemental Damage": {
+      "pseudo": "dmgPrefix",
+      "side": "prefix",
+      "normalize": [
+        5,
+        15
+      ]
+    },
+    "#% increased Attack Damage": {
+      "pseudo": "dmgPrefix",
+      "side": "prefix",
+      "normalize": [
+        5,
+        15
+      ]
+    },
+    "#% increased Melee Damage": {
+      "pseudo": "dmgPrefix",
+      "side": "prefix",
+      "normalize": [
+        5,
+        15
+      ]
+    },
+    "#% increased Projectile Damage": {
+      "pseudo": "dmgPrefix",
+      "side": "prefix",
+      "normalize": [
+        5,
+        15
+      ]
+    },
+    "#% increased Global Physical Damage": {
+      "pseudo": "dmgPrefix",
+      "side": "prefix",
+      "normalize": [
+        5,
+        15
+      ]
+    },
+    "#% increased Fire Damage": {
+      "pseudo": "dmgPrefix",
+      "side": "prefix",
+      "normalize": [
+        5,
+        15
+      ]
+    },
+    "#% increased Cold Damage": {
+      "pseudo": "dmgPrefix",
+      "side": "prefix",
+      "normalize": [
+        5,
+        15
+      ]
+    },
+    "#% increased Lightning Damage": {
+      "pseudo": "dmgPrefix",
+      "side": "prefix",
+      "normalize": [
+        5,
+        15
+      ]
+    },
+    "#% increased Chaos Damage": {
+      "pseudo": "dmgPrefix",
+      "side": "prefix",
+      "normalize": [
+        7,
+        13
+      ]
+    },
+    "Minions deal #% increased Damage": {
+      "pseudo": "minionPrefix",
+      "side": "prefix",
+      "normalize": [
+        5,
+        15
+      ]
+    }
+  },
+  "pseudo": {
+    "critSuffixes": {
+      "floor": 0,
+      "cap": 2,
+      "note": "sum of roll qualities of crit suffixes; 2 = two max rolls"
+    },
+    "minionSuffixes": {
+      "floor": 0,
+      "cap": 2
+    },
+    "speed": {
+      "floor": 0,
+      "cap": 1,
+      "agg": "max"
+    },
+    "utilitySuffix": {
+      "floor": 0,
+      "cap": 1,
+      "agg": "max",
+      "note": "max resistance or movement speed"
+    },
+    "dmgPrefix": {
+      "floor": 0,
+      "cap": 2,
+      "note": "two matching damage prefixes = 2"
+    },
+    "minionPrefix": {
+      "floor": 0,
+      "cap": 1
+    }
+  },
+  "archetypes": [
+    {
+      "id": "crit",
+      "label": "Crit jewel",
+      "gate": {
+        "anyOf": [
+          {
+            "pseudo": "critSuffixes",
+            "minValue": 0.3
+          }
+        ]
+      },
+      "weights": {
+        "critSuffixes": 55,
+        "dmgPrefix": 25,
+        "speed": 10,
+        "utilitySuffix": 10
+      },
+      "priceMult": 1.0,
+      "confidence": "medium",
+      "buyer": "Crit builds; crit suffixes carry jewel value (Zen_M, Conner Converse)"
+    },
+    {
+      "id": "minion",
+      "label": "Minion jewel",
+      "gate": {
+        "anyOf": [
+          {
+            "pseudo": "minionSuffixes",
+            "minValue": 0.3
+          }
+        ]
+      },
+      "weights": {
+        "minionSuffixes": 60,
+        "minionPrefix": 25,
+        "utilitySuffix": 15
+      },
+      "priceMult": 1.0,
+      "confidence": "low"
+    }
+  ],
+  "priceBands": [
+    {
+      "id": "vendor",
+      "minScore": 0,
+      "fair": {
+        "d1_3": 0,
+        "d4_10": 0,
+        "d11p": 0
+      }
+    },
+    {
+      "id": "low",
+      "minScore": 25,
+      "fair": {
+        "d1_3": 0.15,
+        "d4_10": 0.08,
+        "d11p": 0.05
+      }
+    },
+    {
+      "id": "decent",
+      "minScore": 40,
+      "fair": {
+        "d1_3": 1,
+        "d4_10": 0.6,
+        "d11p": 0.4
+      }
+    },
+    {
+      "id": "good",
+      "minScore": 55,
+      "fair": {
+        "d1_3": 5,
+        "d4_10": 4,
+        "d11p": 3
+      },
+      "note": "~5 div for a good 4-mod crit jewel (Conner Converse)"
+    },
+    {
+      "id": "great",
+      "minScore": 75,
+      "fair": {
+        "d1_3": 15,
+        "d4_10": 12,
+        "d11p": 10
+      }
+    },
+    {
+      "id": "top",
+      "minScore": 90,
+      "fair": {
+        "d1_3": 40,
+        "d4_10": 35,
+        "d11p": 30
+      },
+      "manual": true,
+      "note": "perfect jewels 30-50 div (Conner Converse)"
+    }
+  ],
+  "bases": {},
+  "whiteBases": {
+    "minIlvl": 0,
+    "bases": [],
+    "fair": {
+      "d1_3": 0,
+      "d4_10": 0,
+      "d11p": 0
+    }
+  },
+  "guideNotes": [
+    "Suffixes carry the value; prefixes are mostly filler.",
+    "A 40-60% 'increased effect of suffixes/prefixes' mod marks a top-tier jewel: always 'check trade'."
+  ],
+  "manualIfTextMatches": "(?i)increased effect of (prefix|suffix)",
+  "manualIfTextMatchesNote": "Conner Converse's 40-60% 'increased effect' crafted mod; exact wording not confirmed, so matched loosely on the raw item text.",
+  "exponent": 1.0,
+  "openAffixBonus": false,
+  "openAffixBonusWhy": "Buyers pay for the finished suffixes; an empty jewel slot adds little."
+}

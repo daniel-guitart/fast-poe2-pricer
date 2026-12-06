@@ -1,0 +1,389 @@
+{
+  "schema": "poe2-fastsell/1",
+  "id": "rings",
+  "label": "Rings",
+  "ee2Categories": [
+    "Ring"
+  ],
+  "classMult": {
+    "d1_3": 1.0,
+    "d4_10": 1.0,
+    "d11p": 1.0
+  },
+  "classMultWhy": "Baseline class: the common band prices were set with rings in mind.",
+  "affixLimits": {
+    "prefix": 3,
+    "suffix": 3
+  },
+  "stats": {
+    "# to maximum Life": {
+      "pseudo": "life",
+      "side": "prefix"
+    },
+    "# to maximum Mana": {
+      "pseudo": "mana",
+      "side": "prefix"
+    },
+    "Adds # to # Physical Damage to Attacks": {
+      "pseudo": "flatPhys",
+      "side": "prefix"
+    },
+    "Adds # to # Fire damage to Attacks": {
+      "pseudo": "flatFire",
+      "side": "prefix"
+    },
+    "Adds # to # Cold damage to Attacks": {
+      "pseudo": "flatCold",
+      "side": "prefix"
+    },
+    "Adds # to # Lightning damage to Attacks": {
+      "pseudo": "flatLightning",
+      "side": "prefix"
+    },
+    "#% increased Rarity of Items found": {
+      "pseudo": "rarity",
+      "side": "either",
+      "note": "Rolls as a prefix and as a suffix; both count."
+    },
+    "#% to Fire Resistance": {
+      "pseudo": "eleRes",
+      "side": "suffix"
+    },
+    "#% to Cold Resistance": {
+      "pseudo": "eleRes",
+      "side": "suffix"
+    },
+    "#% to Lightning Resistance": {
+      "pseudo": "eleRes",
+      "side": "suffix"
+    },
+    "#% to all Elemental Resistances": {
+      "pseudo": "eleRes",
+      "factor": 3,
+      "side": "suffix"
+    },
+    "#% to Fire and Cold Resistances": {
+      "pseudo": "eleRes",
+      "factor": 2,
+      "side": "implicit"
+    },
+    "#% to Cold and Lightning Resistances": {
+      "pseudo": "eleRes",
+      "factor": 2,
+      "side": "implicit"
+    },
+    "#% to Fire and Lightning Resistances": {
+      "pseudo": "eleRes",
+      "factor": 2,
+      "side": "implicit"
+    },
+    "#% to Chaos Resistance": {
+      "pseudo": "chaosRes",
+      "side": "suffix"
+    },
+    "# to Strength": {
+      "pseudo": "attributes",
+      "side": "suffix"
+    },
+    "# to Dexterity": {
+      "pseudo": "attributes",
+      "side": "suffix"
+    },
+    "# to Intelligence": {
+      "pseudo": "attributes",
+      "side": "suffix"
+    },
+    "# to all Attributes": {
+      "pseudo": "attributes",
+      "factor": 3,
+      "side": "suffix"
+    },
+    "# to Accuracy Rating": {
+      "pseudo": "accuracy",
+      "side": "prefix"
+    },
+    "#% increased Fire Damage": {
+      "pseudo": "pctEleDmg",
+      "side": "prefix"
+    },
+    "#% increased Cold Damage": {
+      "pseudo": "pctEleDmg",
+      "side": "prefix"
+    },
+    "#% increased Lightning Damage": {
+      "pseudo": "pctEleDmg",
+      "side": "prefix"
+    },
+    "#% increased Chaos Damage": {
+      "pseudo": "pctEleDmg",
+      "side": "prefix"
+    },
+    "#% increased Cast Speed": {
+      "pseudo": "castSpeed",
+      "side": "suffix",
+      "note": "Normally only the Pearl Ring implicit"
+    },
+    "#% increased maximum Life": {
+      "pseudo": "lifePct",
+      "side": "implicit",
+      "note": "Vitalic Ring implicit"
+    },
+    "#% to all maximum Resistances": {
+      "pseudo": "maxRes",
+      "side": "implicit",
+      "note": "Biostatic Ring implicit"
+    }
+  },
+  "pseudo": {
+    "flatPhys": {
+      "floor": 6,
+      "cap": 25.5,
+      "note": "avg; top tier (ilvl 75) 12-19 to 22-32"
+    },
+    "flatFire": {
+      "floor": 10,
+      "cap": 37,
+      "note": "avg; top tier (ilvl 75) 25-29 to 37-45"
+    },
+    "flatCold": {
+      "floor": 9,
+      "cap": 30.5
+    },
+    "flatLightning": {
+      "floor": 12,
+      "cap": 37.5
+    },
+    "flatEleBest": {
+      "derived": "max",
+      "of": [
+        "flatFire",
+        "flatCold",
+        "flatLightning"
+      ],
+      "note": "buyers search one element"
+    },
+    "eleRes": {
+      "floor": 20,
+      "cap": 100,
+      "note": "total elemental resistance incl. implicits, like the trade pseudo"
+    },
+    "chaosRes": {
+      "floor": 5,
+      "cap": 27
+    },
+    "attributes": {
+      "floor": 10,
+      "cap": 70
+    },
+    "life": {
+      "floor": 40,
+      "cap": 119,
+      "note": "top tier ilvl 54: 100-119"
+    },
+    "lifePct": {
+      "floor": 2,
+      "cap": 6
+    },
+    "mana": {
+      "floor": 50,
+      "cap": 179
+    },
+    "rarity": {
+      "floor": 5,
+      "cap": 40
+    },
+    "accuracy": {
+      "floor": 150,
+      "cap": 450
+    },
+    "pctEleDmg": {
+      "floor": 8,
+      "cap": 30,
+      "agg": "max"
+    },
+    "castSpeed": {
+      "floor": 5,
+      "cap": 15
+    },
+    "maxRes": {
+      "floor": 0,
+      "cap": 1
+    }
+  },
+  "archetypes": [
+    {
+      "id": "attack",
+      "label": "Attack ring (flat added damage)",
+      "gate": {
+        "anyOf": [
+          {
+            "pseudo": "flatPhys",
+            "minQ": 0.4
+          },
+          {
+            "pseudo": "flatEleBest",
+            "minQ": 0.4
+          }
+        ]
+      },
+      "weights": {
+        "flatPhys": 30,
+        "flatEleBest": 22,
+        "eleRes": 15,
+        "life": 13,
+        "attributes": 8,
+        "chaosRes": 6,
+        "accuracy": 3,
+        "rarity": 3,
+        "lifePct": 3,
+        "maxRes": 8
+      },
+      "priceMult": 1.0,
+      "confidence": "medium",
+      "buyer": "Any attack build; the main reason people buy rare rings (MisoxShiru)"
+    },
+    {
+      "id": "defense",
+      "label": "Resistance / life ring",
+      "gate": {
+        "allOf": [
+          {
+            "pseudo": "eleRes",
+            "minValue": 60
+          }
+        ]
+      },
+      "weights": {
+        "eleRes": 40,
+        "life": 25,
+        "chaosRes": 15,
+        "attributes": 15,
+        "rarity": 5,
+        "lifePct": 5,
+        "maxRes": 12
+      },
+      "priceMult": 0.5,
+      "confidence": "medium",
+      "buyer": "Builds filling resistance gaps; rings are the easiest resistance slot (Woolie)"
+    },
+    {
+      "id": "rarity",
+      "label": "Rarity ring",
+      "gate": {
+        "allOf": [
+          {
+            "pseudo": "rarity",
+            "minValue": 20
+          }
+        ]
+      },
+      "weights": {
+        "rarity": 45,
+        "eleRes": 25,
+        "life": 15,
+        "attributes": 10,
+        "chaosRes": 5,
+        "maxRes": 8
+      },
+      "priceMult": 0.7,
+      "confidence": "low",
+      "buyer": "Farmers; rarity was in demand in 0.5 (Viking0071)"
+    },
+    {
+      "id": "caster",
+      "label": "Caster ring",
+      "gate": {
+        "anyOf": [
+          {
+            "pseudo": "pctEleDmg",
+            "minQ": 0.5
+          }
+        ]
+      },
+      "weights": {
+        "pctEleDmg": 30,
+        "mana": 20,
+        "eleRes": 20,
+        "life": 10,
+        "attributes": 10,
+        "castSpeed": 10
+      },
+      "priceMult": 0.4,
+      "confidence": "low",
+      "buyer": "Spell builds; not covered by the videos"
+    }
+  ],
+  "bases": {
+    "Iron Ring": {
+      "baseMult": 0.9,
+      "note": "weak implicit (MisoxShiru)"
+    },
+    "Lazuli Ring": {
+      "baseMult": 0.9,
+      "note": "weak implicit (MisoxShiru)"
+    },
+    "Breach Ring": {
+      "baseMult": 1.1,
+      "note": "+20% max quality; worth more than Iron at equal rolls (MisoxShiru)"
+    },
+    "Refined Breach Ring": {
+      "baseMult": 1.15,
+      "note": "+25% max quality"
+    },
+    "Dusk Ring": {
+      "affixLimits": {
+        "prefix": 4,
+        "suffix": 2
+      }
+    },
+    "Gloam Ring": {
+      "affixLimits": {
+        "prefix": 2,
+        "suffix": 4
+      }
+    },
+    "Penumbra Ring": {
+      "affixLimits": {
+        "prefix": 5,
+        "suffix": 1
+      }
+    },
+    "Tenebrous Ring": {
+      "affixLimits": {
+        "prefix": 1,
+        "suffix": 5
+      }
+    },
+    "Grasping Ring": {
+      "manual": true,
+      "note": "implicit value unknown"
+    },
+    "Abyssal Signet": {
+      "manual": true,
+      "note": "implicit value unknown"
+    }
+  },
+  "whiteBases": {
+    "minIlvl": 75,
+    "bases": [
+      "Breach Ring",
+      "Refined Breach Ring",
+      "Vitalic Ring",
+      "Biostatic Ring",
+      "Kinetic Ring",
+      "Prismatic Ring",
+      "Amethyst Ring"
+    ],
+    "fair": {
+      "d1_3": 0.03,
+      "d4_10": 0.01,
+      "d11p": 0
+    },
+    "confidence": "low"
+  },
+  "guideNotes": [
+    "Tier 1 pickup slot (MisoxShiru).",
+    "Key mods top out at ilvl 75 except T1 resistances (82).",
+    "Putrefaction target #2 (Viking0071)."
+  ]
+}

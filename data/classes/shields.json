@@ -1,0 +1,262 @@
+{
+  "schema": "poe2-fastsell/1",
+  "id": "shields",
+  "label": "Shields and bucklers",
+  "ee2Categories": [
+    "Shield",
+    "Buckler"
+  ],
+  "classMult": {
+    "d1_3": 0.6,
+    "d4_10": 0.5,
+    "d11p": 0.4
+  },
+  "classMultWhy": "Tier 3: bigger defence number wins (MisoxShiru).",
+  "affixLimits": {
+    "prefix": 3,
+    "suffix": 3
+  },
+  "stats": {
+    "# to maximum Life": {
+      "pseudo": "life",
+      "side": "prefix"
+    },
+    "# to maximum Mana": {
+      "pseudo": "mana",
+      "side": "prefix"
+    },
+    "#% to Fire Resistance": {
+      "pseudo": "eleRes",
+      "side": "suffix"
+    },
+    "#% to Cold Resistance": {
+      "pseudo": "eleRes",
+      "side": "suffix"
+    },
+    "#% to Lightning Resistance": {
+      "pseudo": "eleRes",
+      "side": "suffix"
+    },
+    "#% to all Elemental Resistances": {
+      "pseudo": "eleRes",
+      "factor": 3,
+      "side": "suffix"
+    },
+    "#% to Fire and Cold Resistances": {
+      "pseudo": "eleRes",
+      "factor": 2,
+      "side": "implicit"
+    },
+    "#% to Cold and Lightning Resistances": {
+      "pseudo": "eleRes",
+      "factor": 2,
+      "side": "implicit"
+    },
+    "#% to Fire and Lightning Resistances": {
+      "pseudo": "eleRes",
+      "factor": 2,
+      "side": "implicit"
+    },
+    "#% to Chaos Resistance": {
+      "pseudo": "chaosRes",
+      "side": "suffix"
+    },
+    "# to Strength": {
+      "pseudo": "attributes",
+      "side": "suffix"
+    },
+    "# to Dexterity": {
+      "pseudo": "attributes",
+      "side": "suffix"
+    },
+    "# to Intelligence": {
+      "pseudo": "attributes",
+      "side": "suffix"
+    },
+    "# to all Attributes": {
+      "pseudo": "attributes",
+      "factor": 3,
+      "side": "suffix"
+    },
+    "# to Armour": {
+      "pseudo": "defenceFlat",
+      "side": "prefix"
+    },
+    "# to Evasion Rating": {
+      "pseudo": "defenceFlat",
+      "side": "prefix"
+    },
+    "# to maximum Energy Shield": {
+      "pseudo": "defenceFlat",
+      "factor": 3.2,
+      "side": "prefix",
+      "note": "x3.2 puts energy shield on the armour/evasion scale"
+    },
+    "#% increased Armour": {
+      "pseudo": "defencePct",
+      "side": "prefix"
+    },
+    "#% increased Evasion Rating": {
+      "pseudo": "defencePct",
+      "side": "prefix"
+    },
+    "#% increased Energy Shield": {
+      "pseudo": "defencePct",
+      "side": "prefix"
+    },
+    "#% increased Armour and Evasion": {
+      "pseudo": "defencePct",
+      "side": "prefix"
+    },
+    "#% increased Armour and Energy Shield": {
+      "pseudo": "defencePct",
+      "side": "prefix"
+    },
+    "#% increased Evasion and Energy Shield": {
+      "pseudo": "defencePct",
+      "side": "prefix"
+    },
+    "#% increased Armour, Evasion and Energy Shield": {
+      "pseudo": "defencePct",
+      "side": "prefix"
+    },
+    "#% increased Block chance": {
+      "pseudo": "block",
+      "side": "prefix"
+    },
+    "#% to all Maximum Elemental Resistances": {
+      "pseudo": "maxRes",
+      "factor": 3,
+      "side": "suffix"
+    },
+    "#% to Maximum Fire Resistance": {
+      "pseudo": "maxRes",
+      "side": "suffix"
+    },
+    "#% to Maximum Cold Resistance": {
+      "pseudo": "maxRes",
+      "side": "suffix"
+    },
+    "#% to Maximum Lightning Resistance": {
+      "pseudo": "maxRes",
+      "side": "suffix"
+    },
+    "#% to Maximum Chaos Resistance": {
+      "pseudo": "maxRes",
+      "side": "suffix"
+    },
+    "#% of Armour also applies to Elemental Damage": {
+      "pseudo": "armourToEle",
+      "side": "suffix"
+    },
+    "Gain Deflection Rating equal to #% of Evasion Rating": {
+      "pseudo": "deflection",
+      "side": "suffix"
+    }
+  },
+  "pseudo": {
+    "eleRes": {
+      "floor": 20,
+      "cap": 100,
+      "note": "total elemental resistance incl. implicits, like the trade pseudo"
+    },
+    "chaosRes": {
+      "floor": 5,
+      "cap": 27
+    },
+    "attributes": {
+      "floor": 10,
+      "cap": 70
+    },
+    "life": {
+      "floor": 60,
+      "cap": 189
+    },
+    "mana": {
+      "floor": 50,
+      "cap": 149
+    },
+    "defenceFlat": {
+      "floor": 96.94999999999999,
+      "cap": 277,
+      "note": "armour + evasion + 3.2 x energy shield, flat local mods"
+    },
+    "defencePct": {
+      "floor": 40,
+      "cap": 110,
+      "note": "any % increased local defence, hybrids included"
+    },
+    "block": {
+      "floor": 10,
+      "cap": 30
+    },
+    "maxRes": {
+      "floor": 0,
+      "cap": 6,
+      "note": "sum of +max resistance points; up to 3 per element at ilvl 81"
+    },
+    "armourToEle": {
+      "floor": 14,
+      "cap": 50
+    },
+    "deflection": {
+      "floor": 10,
+      "cap": 26
+    }
+  },
+  "archetypes": [
+    {
+      "id": "defense",
+      "label": "Defensive shield",
+      "gate": {
+        "anyOf": [
+          {
+            "pseudo": "life",
+            "minQ": 0.3
+          },
+          {
+            "pseudo": "eleRes",
+            "minQ": 0.4
+          },
+          {
+            "pseudo": "defencePct",
+            "minQ": 0.5
+          },
+          {
+            "pseudo": "maxRes",
+            "minQ": 0.3
+          }
+        ]
+      },
+      "weights": {
+        "life": 25,
+        "eleRes": 25,
+        "maxRes": 15,
+        "defencePct": 10,
+        "defenceFlat": 8,
+        "block": 7,
+        "chaosRes": 6,
+        "attributes": 4
+      },
+      "priceMult": 1.0,
+      "confidence": "low"
+    }
+  ],
+  "bases": {},
+  "whiteBases": {
+    "minIlvl": 82,
+    "requires": "exceptional",
+    "bases": "any",
+    "fair": {
+      "d1_3": 0.3,
+      "d4_10": 0.2,
+      "d11p": 0.15
+    },
+    "confidence": "low",
+    "note": "Only exceptional bases with an extra socket are worth listing white (MisoxShiru)."
+  },
+  "guideNotes": [
+    "Not covered in detail by the videos; MisoxShiru: bigger defence number = better at ilvl 65+.",
+    "Max resistance mods are the premium suffixes (poe2db weights 125-250)."
+  ]
+}

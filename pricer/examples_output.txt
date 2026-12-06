@@ -1,0 +1,82 @@
+== Good attack ring [Ring, rare, ilvl 78]
+   scores {'attack': 36.2, 'defense': 27.9}  open affixes 1
+   d1_3: 100 ex | d4_10: 40 ex | d11p: 12 ex
+== Near-perfect attack ring [Ring, rare, ilvl 82]
+   scores {'attack': 72.0, 'defense': 60.8}  open affixes 0
+   d1_3: CHECK TRADE (estimate 16 div) | d4_10: CHECK TRADE (estimate 11 div) | d11p: CHECK TRADE (estimate 11 div)
+== Junk ring [Ring, rare, ilvl 70]
+   scores {}  open affixes None
+   note: no archetype gate passed (missing the slot's key mod)
+   d1_3: vendor | d4_10: vendor | d11p: vendor
+== +3 minion amulet [Amulet, rare, ilvl 79]
+   scores {'minion': 55.7}  open affixes 2
+   d1_3: 6 div | d4_10: 2.5 div | d11p: 225 ex
+== Life/res amulet [Amulet, rare, ilvl 70]
+   scores {'defense': 29.0}  open affixes 2
+   d1_3: 25 ex | d4_10: 10 ex | d11p: 3 ex
+== Life + double res belt [Belt, rare, ilvl 72]
+   scores {'lifeRes': 56.0}  open affixes 3
+   d1_3: 6 div | d4_10: 175 ex | d11p: 30 ex
+== White Heavy Belt [Belt, normal, ilvl 40]
+   note: Chance bases for Headhunter (Heavy) and Mageblood (Utility): always pick up (MisoxShiru). Price is a guess; check trade.
+   d1_3: 6 ex | d4_10: 6 ex | d11p: 5 ex
+== 30% MS boots, tier 1 map [Boots, rare, ilvl 66]
+   scores {'movespeed': 48.7, 'noMoveSpeed': 41.9}  open affixes 1
+   d1_3: 2.25 div | d4_10: 110 ex | d11p: 40 ex
+== Exceptional 35% MS boots (Viking0071 craft) [Boots, rare, ilvl 82]
+   scores {'movespeed': 81.2, 'noMoveSpeed': 81.2}  open affixes 0
+   d1_3: CHECK TRADE (estimate 37 div) | d4_10: CHECK TRADE (estimate 21 div) | d11p: CHECK TRADE (estimate 17 div)
+== Boots without movement speed [Boots, rare, ilvl 75]
+   scores {'noMoveSpeed': 49.0}  open affixes 2
+   d1_3: 60 ex | d4_10: 20 ex | d11p: 6 ex
+== Attack gloves [Gloves, rare, ilvl 77]
+   scores {'attack': 40.1}  open affixes 2
+   d1_3: 175 ex | d4_10: 50 ex | d11p: 20 ex
+== +2 minion helmet [Helmet, rare, ilvl 68]
+   scores {'minion': 58.4, 'defense': 32.4}  open affixes 2
+   d1_3: 4.25 div | d4_10: 250 ex | d11p: 125 ex
+== Life/res chest [Body Armour, rare, ilvl 81]
+   scores {'defense': 58.1}  open affixes 1
+   d1_3: 5 div | d4_10: 2 div | d11p: 150 ex
+== Max-res shield [Shield, rare, ilvl 82]
+   scores {'defense': 46.8}  open affixes 2
+   d1_3: 150 ex | d4_10: 60 ex | d11p: 18 ex
+== Caster focus [Focus, rare, ilvl 74]
+   scores {'caster': 49.2}  open affixes 2
+   d1_3: 150 ex | d4_10: 60 ex | d11p: 25 ex
+== Bow quiver [Quiver, rare, ilvl 76]
+   scores {'bow': 46.4}  open affixes 2
+   d1_3: 175 ex | d4_10: 70 ex | d11p: 20 ex
+== Physical bow [Bow, rare, ilvl 82]
+   scores {'physical': 48.8}  open affixes 1
+   d1_3: 3.25 div | d4_10: 200 ex | d11p: 90 ex
+== Elemental crossbow [Crossbow, rare, ilvl 80]
+   scores {'elemental': 37.1}  open affixes 3
+   d1_3: 175 ex | d4_10: 70 ex | d11p: 25 ex
+== Mediocre two-hand mace [Two Hand Mace, rare, ilvl 70]
+   scores {}  open affixes None
+   note: no archetype gate passed (missing the slot's key mod)
+   d1_3: vendor | d4_10: vendor | d11p: vendor
+== +5 cold wand [Wand, rare, ilvl 81]
+   scores {'caster': 53.2}  open affixes 3
+   d1_3: 7 div | d4_10: 3 div | d11p: 225 ex
+== Staff +1 with big damage (Woolie's example) [Staff, rare, ilvl 70]
+   scores {}  open affixes None
+   note: no archetype gate passed (missing the slot's key mod)
+   d1_3: vendor | d4_10: vendor | d11p: vendor
+== Regular crit jewel, good rolls [Jewel, rare, ilvl 80]
+   scores {'crit': 57.8}  open affixes 0
+   d1_3: 5 div | d4_10: 4 div | d11p: 2.75 div
+== Time-Lost Sapphire, very large, crit pair, max rolls [Jewel, rare, ilvl 80]
+   scores {'crit': 100.0}  open affixes 1
+   d1_3: CHECK TRADE (estimate 35 div) | d4_10: CHECK TRADE (estimate 30 div) | d11p: CHECK TRADE (estimate 25 div)
+== Time-Lost Sapphire, very large, crit pair, mid rolls [Jewel, rare, ilvl 80]
+   scores {'crit': 58.8}  open affixes 1
+   d1_3: CHECK TRADE (estimate 11 div) | d4_10: 7 div | d11p: 5 div
+== Time-Lost Sapphire, medium radius [Jewel, rare, ilvl 80]
+   scores {}  open affixes None
+   note: no archetype gate passed (missing the slot's key mod)
+   d1_3: vendor | d4_10: vendor | d11p: vendor
+== Unidentified ring [Ring, rare, ilvl 80]
+   note: unidentified
+   d1_3: IDENTIFY FIRST | d4_10: IDENTIFY FIRST | d11p: IDENTIFY FIRST

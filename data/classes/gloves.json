@@ -1,0 +1,324 @@
+{
+  "schema": "poe2-fastsell/1",
+  "id": "gloves",
+  "label": "Gloves",
+  "ee2Categories": [
+    "Gloves"
+  ],
+  "classMult": {
+    "d1_3": 1.0,
+    "d4_10": 0.8,
+    "d11p": 0.8
+  },
+  "classMultWhy": "Tier 2 pickup slot; a couple of offensive lines already sell (MisoxShiru).",
+  "affixLimits": {
+    "prefix": 3,
+    "suffix": 3
+  },
+  "stats": {
+    "# to maximum Life": {
+      "pseudo": "life",
+      "side": "prefix"
+    },
+    "# to maximum Mana": {
+      "pseudo": "mana",
+      "side": "prefix"
+    },
+    "#% to Fire Resistance": {
+      "pseudo": "eleRes",
+      "side": "suffix"
+    },
+    "#% to Cold Resistance": {
+      "pseudo": "eleRes",
+      "side": "suffix"
+    },
+    "#% to Lightning Resistance": {
+      "pseudo": "eleRes",
+      "side": "suffix"
+    },
+    "#% to all Elemental Resistances": {
+      "pseudo": "eleRes",
+      "factor": 3,
+      "side": "suffix"
+    },
+    "#% to Fire and Cold Resistances": {
+      "pseudo": "eleRes",
+      "factor": 2,
+      "side": "implicit"
+    },
+    "#% to Cold and Lightning Resistances": {
+      "pseudo": "eleRes",
+      "factor": 2,
+      "side": "implicit"
+    },
+    "#% to Fire and Lightning Resistances": {
+      "pseudo": "eleRes",
+      "factor": 2,
+      "side": "implicit"
+    },
+    "#% to Chaos Resistance": {
+      "pseudo": "chaosRes",
+      "side": "suffix"
+    },
+    "# to Strength": {
+      "pseudo": "attributes",
+      "side": "suffix"
+    },
+    "# to Dexterity": {
+      "pseudo": "attributes",
+      "side": "suffix"
+    },
+    "# to Intelligence": {
+      "pseudo": "attributes",
+      "side": "suffix"
+    },
+    "# to all Attributes": {
+      "pseudo": "attributes",
+      "factor": 3,
+      "side": "suffix"
+    },
+    "# to Armour": {
+      "pseudo": "defenceFlat",
+      "side": "prefix"
+    },
+    "# to Evasion Rating": {
+      "pseudo": "defenceFlat",
+      "side": "prefix"
+    },
+    "# to maximum Energy Shield": {
+      "pseudo": "defenceFlat",
+      "factor": 3.2,
+      "side": "prefix",
+      "note": "x3.2 puts energy shield on the armour/evasion scale"
+    },
+    "#% increased Armour": {
+      "pseudo": "defencePct",
+      "side": "prefix"
+    },
+    "#% increased Evasion Rating": {
+      "pseudo": "defencePct",
+      "side": "prefix"
+    },
+    "#% increased Energy Shield": {
+      "pseudo": "defencePct",
+      "side": "prefix"
+    },
+    "#% increased Armour and Evasion": {
+      "pseudo": "defencePct",
+      "side": "prefix"
+    },
+    "#% increased Armour and Energy Shield": {
+      "pseudo": "defencePct",
+      "side": "prefix"
+    },
+    "#% increased Evasion and Energy Shield": {
+      "pseudo": "defencePct",
+      "side": "prefix"
+    },
+    "#% increased Armour, Evasion and Energy Shield": {
+      "pseudo": "defencePct",
+      "side": "prefix"
+    },
+    "#% increased Rarity of Items found": {
+      "pseudo": "rarity",
+      "side": "either",
+      "note": "Rolls as a prefix and as a suffix; both count."
+    },
+    "Adds # to # Physical Damage to Attacks": {
+      "pseudo": "flatPhys",
+      "side": "prefix"
+    },
+    "Adds # to # Fire damage to Attacks": {
+      "pseudo": "flatFire",
+      "side": "prefix"
+    },
+    "Adds # to # Cold damage to Attacks": {
+      "pseudo": "flatCold",
+      "side": "prefix"
+    },
+    "Adds # to # Lightning damage to Attacks": {
+      "pseudo": "flatLightning",
+      "side": "prefix"
+    },
+    "# to Level of all Melee Skills": {
+      "pseudo": "meleeLevels",
+      "side": "suffix"
+    },
+    "#% increased Attack Speed": {
+      "pseudo": "attackSpeed",
+      "side": "suffix"
+    },
+    "#% increased Critical Damage Bonus": {
+      "pseudo": "critDmg",
+      "side": "suffix"
+    },
+    "# to Accuracy Rating": {
+      "pseudo": "accuracy",
+      "side": "prefix"
+    }
+  },
+  "pseudo": {
+    "eleRes": {
+      "floor": 20,
+      "cap": 100,
+      "note": "total elemental resistance incl. implicits, like the trade pseudo"
+    },
+    "chaosRes": {
+      "floor": 5,
+      "cap": 27
+    },
+    "attributes": {
+      "floor": 10,
+      "cap": 70
+    },
+    "life": {
+      "floor": 40,
+      "cap": 149
+    },
+    "mana": {
+      "floor": 50,
+      "cap": 149
+    },
+    "defenceFlat": {
+      "floor": 66.5,
+      "cap": 190,
+      "note": "armour + evasion + 3.2 x energy shield, flat local mods"
+    },
+    "defencePct": {
+      "floor": 40,
+      "cap": 100,
+      "note": "any % increased local defence, hybrids included"
+    },
+    "flatPhys": {
+      "floor": 6,
+      "cap": 25.5,
+      "note": "avg; top tier (ilvl 75) 12-19 to 22-32"
+    },
+    "flatFire": {
+      "floor": 10,
+      "cap": 37,
+      "note": "avg; top tier (ilvl 75) 25-29 to 37-45"
+    },
+    "flatCold": {
+      "floor": 9,
+      "cap": 30.5
+    },
+    "flatLightning": {
+      "floor": 12,
+      "cap": 37.5
+    },
+    "flatEleBest": {
+      "derived": "max",
+      "of": [
+        "flatFire",
+        "flatCold",
+        "flatLightning"
+      ],
+      "note": "buyers search one element"
+    },
+    "meleeLevels": {
+      "floor": 0,
+      "cap": 2
+    },
+    "attackSpeed": {
+      "floor": 5,
+      "cap": 16
+    },
+    "critDmg": {
+      "floor": 15,
+      "cap": 34
+    },
+    "rarity": {
+      "floor": 5,
+      "cap": 18
+    },
+    "accuracy": {
+      "floor": 150,
+      "cap": 550
+    }
+  },
+  "archetypes": [
+    {
+      "id": "attack",
+      "label": "Attack gloves",
+      "gate": {
+        "anyOf": [
+          {
+            "pseudo": "flatPhys",
+            "minQ": 0.4
+          },
+          {
+            "pseudo": "flatEleBest",
+            "minQ": 0.4
+          },
+          {
+            "pseudo": "meleeLevels",
+            "minQ": 0.5
+          },
+          {
+            "pseudo": "attackSpeed",
+            "minQ": 0.5
+          }
+        ]
+      },
+      "weights": {
+        "flatPhys": 20,
+        "flatEleBest": 15,
+        "meleeLevels": 15,
+        "attackSpeed": 12,
+        "critDmg": 8,
+        "life": 10,
+        "eleRes": 12,
+        "attributes": 4,
+        "accuracy": 2,
+        "rarity": 2
+      },
+      "priceMult": 1.0,
+      "confidence": "medium",
+      "buyer": "Attack builds (Dopamine Hunter's prefix/suffix list)"
+    },
+    {
+      "id": "defense",
+      "label": "Life / resistance gloves",
+      "gate": {
+        "anyOf": [
+          {
+            "pseudo": "eleRes",
+            "minValue": 60
+          },
+          {
+            "pseudo": "life",
+            "minValue": 100
+          }
+        ]
+      },
+      "weights": {
+        "life": 30,
+        "eleRes": 35,
+        "defencePct": 15,
+        "chaosRes": 10,
+        "attributes": 5,
+        "rarity": 5
+      },
+      "priceMult": 0.4,
+      "confidence": "medium"
+    }
+  ],
+  "bases": {},
+  "whiteBases": {
+    "minIlvl": 82,
+    "requires": "exceptional",
+    "bases": "any",
+    "fair": {
+      "d1_3": 0.5,
+      "d4_10": 0.4,
+      "d11p": 0.3
+    },
+    "confidence": "low",
+    "note": "Only exceptional bases with an extra socket are worth listing white (MisoxShiru)."
+  },
+  "guideNotes": [
+    "+2 melee, attack speed and crit damage available at map tier 1; top flat damage at ilvl 75.",
+    "Putrefaction target #4 (Viking0071)."
+  ]
+}
