@@ -155,6 +155,11 @@
     "# to Accuracy Rating": {
       "pseudo": "accuracy",
       "side": "prefix"
+    },
+    "#% increased Critical Hit Chance": {
+      "pseudo": "critChance",
+      "side": "suffix",
+      "note": "Can roll on gloves from 1.0; values not published yet"
     }
   },
   "pseudo": {
@@ -235,6 +240,11 @@
     "accuracy": {
       "floor": 150,
       "cap": 550
+    },
+    "critChance": {
+      "floor": 10,
+      "cap": 34,
+      "note": "Guess (helmet values) until poe2db shows 1.0 gloves"
     }
   },
   "archetypes": [
@@ -266,16 +276,17 @@
         "flatEleBest": 15,
         "meleeLevels": 15,
         "attackSpeed": 12,
-        "critDmg": 8,
+        "critDmg": 3,
         "life": 10,
         "eleRes": 12,
         "attributes": 4,
         "accuracy": 2,
-        "rarity": 2
+        "rarity": 2,
+        "critChance": 8
       },
       "priceMult": 1.0,
       "confidence": "medium",
-      "buyer": "Attack builds (Dopamine Hunter's prefix/suffix list)"
+      "buyer": "Attack builds (Dopamine Hunter's list). 1.0: crit damage can no longer roll on gloves, crit chance can"
     },
     {
       "id": "defense",
@@ -320,5 +331,8 @@
   "guideNotes": [
     "+2 melee, attack speed and crit damage available at map tier 1; top flat damage at ilvl 75.",
     "Putrefaction target #4 (Viking0071)."
+  ],
+  "patch10": [
+    "Crit damage bonus removed from gloves, crit chance added (1.0 patch notes)."
   ]
 }

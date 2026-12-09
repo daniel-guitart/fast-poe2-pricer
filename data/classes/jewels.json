@@ -282,8 +282,8 @@
         "utilitySuffix": 10
       },
       "priceMult": 1.0,
-      "confidence": "medium",
-      "buyer": "Crit builds; crit suffixes carry jewel value (Zen_M, Conner Converse)"
+      "confidence": "low",
+      "buyer": "Crit builds. 1.0: crit chance can no longer roll on jewels, so new crit jewels are crit damage jewels; 0.5 crit chance jewels are legacy items"
     },
     {
       "id": "minion",
@@ -382,5 +382,10 @@
   "manualIfTextMatchesNote": "Conner Converse's 40-60% 'increased effect' crafted mod; exact wording not confirmed, so matched loosely on the raw item text.",
   "exponent": 1.0,
   "openAffixBonus": false,
-  "openAffixBonusWhy": "Buyers pay for the finished suffixes; an empty jewel slot adds little."
+  "openAffixBonusWhy": "Buyers pay for the finished suffixes; an empty jewel slot adds little.",
+  "patch10": [
+    "Crit chance can no longer roll on jewels; weapon- and skill-specific crit damage removed; generic crit damage now on all jewel types.",
+    "Most jewel mod ranges narrower (values not published); 16 new jewel mods; weapon-specific attack speed removed.",
+    "Liquid Contempt's +1 prefix/suffix mods are now fractured, which likely ends Conner Converse's 5-mod method (1.0 patch notes)."
+  ]
 }

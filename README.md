@@ -2,13 +2,13 @@
 
 Item value data for Path of Exile 2, built to be plugged into [Exiled Exchange 2](https://github.com/Kvan7/Exiled-Exchange-2) (the PoE2 fork of Awakened PoE Trade). When you price-check an item, the tool should instantly show a **fast-sale listing price** for fixed-price stash tabs, based on the item's mods, item level, rarity and open affixes, for the current point in the league.
 
-Status (6-7 Dec 2026): data model, data for every gear class and jewels, a reference pricer in Python and tests are done. **Not done:** the EE2 integration (TypeScript) and price calibration against live trade data. Mod data is from patch 0.5; PoE2 1.0 launches on 11 Dec 2026 and must be re-checked.
+Status (9 Dec 2026): data model, data for every gear class and jewels, a reference pricer in Python and tests are done. **Not done:** the EE2 integration (TypeScript) and price calibration against live trade data. Mod data is from patch 0.5, adjusted where the 1.0 patch notes (9 Dec 2026) give new numbers; re-check everything with poe2db after 1.0 launches on 11 Dec 2026.
 
 ## What is in the repo
 
 | Path | What it is |
 | --- | --- |
-| `docs/valuation-guide.md` | The knowledge base: what makes PoE2 items valuable, synthesised from 9 videos and checked against poe2db. Start here. |
+| `docs/valuation-guide.md` | The knowledge base: what makes PoE2 items valuable, synthesised from 10 videos and checked against poe2db. Start here. |
 | `docs/pricing-model.md` | How the guide became a pricing model: archetypes, scores, bands, tranches, underpricing, confidence, calibration plan. |
 | `docs/data-format.md` | Field-by-field reference for the JSON files and the pricer's input and output. |
 | `data/common.json` | Shared settings: tranches, discounts, rounding, default price bands, modifiers. |

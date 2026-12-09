@@ -187,7 +187,8 @@
     },
     "spellDmg": {
       "floor": 10,
-      "cap": 30
+      "cap": 45,
+      "note": "1.0: T1 39-45% (0.5: 27-30)"
     },
     "rarity": {
       "floor": 5,
@@ -321,7 +322,7 @@
         "attributes": 10,
         "lifePct": 5
       },
-      "priceMult": 0.6,
+      "priceMult": 0.4,
       "confidence": "low"
     },
     {
@@ -347,7 +348,7 @@
         "attributes": 15,
         "spirit": 10
       },
-      "priceMult": 0.4,
+      "priceMult": 0.3,
       "confidence": "medium"
     },
     {
@@ -367,7 +368,7 @@
         "life": 15,
         "attributes": 15
       },
-      "priceMult": 0.7,
+      "priceMult": 0.5,
       "confidence": "low"
     }
   ],
@@ -394,6 +395,10 @@
   "guideNotes": [
     "Tier 1 pickup slot.",
     "+3 spell, minion, melee or projectile at ilvl 75 (map tier 11).",
-    "Only needs ilvl 75; 82 adds little (MisoxShiru)."
+    "Only needs ilvl 75; 82 adds little (MisoxShiru).",
+    "+skills are mandatory; amulets without them sell for little (XTheFarmerX)"
+  ],
+  "patch10": [
+    "Amulet % spell damage T1 39-45%; jewellery cast speed T1 21-24% (1.0 patch notes)."
   ]
 }

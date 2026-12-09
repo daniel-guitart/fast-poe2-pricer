@@ -1,6 +1,6 @@
 {
   "schema": "poe2-fastsell/1",
-  "dataPatch": "0.5 (poe2db, read 2026-12-06). Re-check every value after 1.0 launches on 2026-12-11.",
+  "dataPatch": "0.5 mod tiers (poe2db, read 2026-12-06), adjusted where the 1.0 patch notes (published 2026-12-09) give new numbers. Values the notes leave open are still 0.5; re-pull poe2db after 1.0 launches on 2026-12-11.",
   "priceUnit": "div",
   "priceStatus": "ESTIMATE. Band prices and class multipliers are starting guesses built from the valuation guide, not measured market data. Calibrate against live trade listings at the start of each tranche.",
   "tranches": [
@@ -29,7 +29,7 @@
       "d4_10": 0.2,
       "d11p": 0.3
     },
-    "discountWhy": "Buyers filter by mods and sort by price, so only the cheapest few matching listings sell fast. Deeper cut later because more near-identical items compete.",
+    "discountWhy": "Buyers filter by mods and sort by price, so only the cheapest few matching listings sell fast. Deeper cut later because more near-identical items compete. XTheFarmerX undercuts by one denomination (about 10%); the deeper cut here aims for a sale within minutes.",
     "minListEx": 2,
     "belowMinAction": "vendor",
     "convertBelowDiv": 2,
@@ -74,7 +74,12 @@
       "divStepAbove20": 5
     },
     "manualAboveDiv": 10,
-    "manualWhy": "At 10+ div a model error or a 30% discount costs more than the time saved. Show 'check trade' with the estimate."
+    "manualWhy": "At 10+ div a model error or a 30% discount costs more than the time saved. Show 'check trade' with the estimate.",
+    "relist": {
+      "afterHours": 6,
+      "action": "lower to the next rounding step below the current price",
+      "why": "XTheFarmerX lowers unsold items every few hours. For the overlay: if an item listed by the tool is still in the tab after this many hours, suggest the next lower price."
+    }
   },
   "scoring": {
     "formula": "q = clamp((value - floor) / (cap - floor), 0, 1); score = 100 * sum(weight * q^exponent) / sum(weights) + bonusPoints",

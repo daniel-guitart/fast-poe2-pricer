@@ -33,6 +33,8 @@ Low and mid bands fall over the league; the top band holds, because inflation li
 
 Buyers filter by mods and sort by price, so the first few matching listings sell. To sell in minutes, an item has to sit at or below the cheapest real comparable listing, which is usually under the typical price because sellers undercut each other. The discount also absorbs part of the model's own error. The percentages are a judgement, not measured.
 
+Relisting: if an item listed by the tool is still unsold after 6 hours, the overlay should suggest the next lower step (`listing.relist`; XTheFarmerX lowers unsold items every few hours).
+
 Rounding: exalt steps of about 10% below 2 divines (prices under 2 div are shown in exalts using EE2's live rate), then 0.25 div steps to 5, 1 div to 20, 5 div above. Under 2 exalts: vendor.
 
 ## Class multipliers
@@ -53,7 +55,8 @@ Relative price level of each class against rings (the baseline), per tranche.
 | quivers | 0.7 | 0.6 | 0.5 | Bow builds only |
 | martial_weapons | 1.5 | 1.5 | 1.5 | Tier 1, highest ceiling |
 | caster_weapons | 1.5 | 1.5 | 1.5 | Tier 1, + levels are huge |
-| jewels, timelost_jewels | own bands | | | Anchored to Conner Converse and Zen_M prices |
+| jewels | own bands | | | Anchored to Conner Converse's prices |
+| timelost_jewels | own bands x0.8 | | | Anchored to Zen_M's 0.5 prices; x0.8 for the 30% radius cut in 1.0 (estimate) |
 
 ## Confidence
 
@@ -63,13 +66,18 @@ Relative price level of each class against rings (the baseline), per tranche.
 
 ## Calibration plan
 
-1. In the first hours of a league, and again on days 4 and 11, sample live trade listings for each class, archetype and band (EE2 already runs trade searches) and fit `priceBands` and `classMult` to them.
+1. In the first hours of a league, and again on days 4 and 11, sample live trade listings for each class, archetype and band (EE2 already runs trade searches) and fit `priceBands` and `classMult` to them. Search the way buyers do: only valued stats, pseudo totals such as total elemental resistance, minimums about 10% below the item's rolls (XTheFarmerX).
 2. Log how long items listed at each discount take to sell, and tune `listing.discount`.
 3. Re-pull mod tiers with `tools/fetch_poe2db_tiers.py` after each patch and update `floor`/`cap` values where top tiers moved.
+
+## Patch 1.0
+
+Where the 1.0 patch notes give numbers, the class files use them (caster + levels and caps, martial crit as % increased with a conversion factor, two-hand flat damage -9%, body life 250, amulet and ring damage, quiver and cast speed tiers, the new belt flask prefix, gloves crit chance). Each changed class file has a `patch10` list. Mods whose new wording or values aren't published (caster "more damage" prefixes, 18 new weapon suffixes, new jewel and Time-Lost mods, new caster suffixes, Traps) are not in the data yet: add them after launch and re-run `tools/validate_refs.py`.
 
 ## Known gaps
 
 - Martial weapons are scored on mods, not DPS. EE2 already computes DPS (`ParsedItem.weaponPHYSICAL`, `weaponELEMENTAL`, `weaponAS`, `weaponCRIT`); a DPS-based score per base would be better.
 - Charms, flasks, sceptres, waystones, tablets, gems and currency are not covered by the guide and have no class file.
+- One crafted (essence) mod and one desecrated mod are allowed per item; the open-affix bonus does not yet check whether those are already used.
 - Open affixes are counted from mod lines; hybrid mods (two lines, one mod) overcount unless the caller passes `explicitModCount`.
 - Zen_M saw double crit chance Time-Lost jewels listed far above crit chance + crit damage at similar rolls; the model treats them the same.

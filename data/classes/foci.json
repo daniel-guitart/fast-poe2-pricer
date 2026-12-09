@@ -103,7 +103,7 @@
     },
     "# to Level of all Spell Skills": {
       "pseudo": "spellLevels",
-      "side": "suffix"
+      "side": "prefix"
     },
     "#% increased Cast Speed": {
       "pseudo": "castSpeed",
@@ -151,11 +151,13 @@
     },
     "spellLevels": {
       "floor": 0,
-      "cap": 2
+      "cap": 1,
+      "note": "1.0: focus +1 all spells, prefix"
     },
     "castSpeed": {
       "floor": 10,
-      "cap": 32
+      "cap": 30,
+      "note": "1.0: T1 28-30%"
     },
     "spellCrit": {
       "floor": 30,
@@ -237,5 +239,8 @@
   },
   "guideNotes": [
     "Not covered by the videos; values follow the general rules (key mod first, bigger number better)."
+  ],
+  "patch10": [
+    "Focus +1 level (was +2), now a prefix; damage prefixes become 'more damage' with unfinished values; new suffixes coming (1.0 patch notes)."
   ]
 }

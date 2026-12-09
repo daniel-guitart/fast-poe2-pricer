@@ -127,12 +127,14 @@
       "cap": 16
     },
     "bowDmg": {
-      "floor": 20,
-      "cap": 59
+      "floor": 15,
+      "cap": 45,
+      "note": "1.0: T1 41-45%"
     },
     "projSpeed": {
-      "floor": 15,
-      "cap": 46
+      "floor": 12,
+      "cap": 40,
+      "note": "1.0: T1 36-40%"
     },
     "accuracy": {
       "floor": 150,
@@ -150,10 +152,6 @@
             "minQ": 0.4
           },
           {
-            "pseudo": "flatEleBest",
-            "minQ": 0.4
-          },
-          {
             "pseudo": "projLevels",
             "minQ": 0.9
           },
@@ -164,10 +162,9 @@
         ]
       },
       "weights": {
-        "flatPhys": 20,
-        "flatEleBest": 15,
+        "flatPhys": 25,
         "projLevels": 15,
-        "critChance": 12,
+        "critChance": 15,
         "critDmg": 10,
         "attackSpeed": 10,
         "bowDmg": 10,
@@ -190,5 +187,8 @@
   },
   "guideNotes": [
     "Top flat damage at ilvl 75 (map tier 11)."
+  ],
+  "patch10": [
+    "Flat fire, cold and lightning to attacks can no longer roll on quivers; projectile speed and bow damage tiers lowered (1.0 patch notes)."
   ]
 }

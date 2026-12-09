@@ -12,11 +12,11 @@
     "Time-Lost Diamond"
   ],
   "classMult": {
-    "d1_3": 1.0,
-    "d4_10": 1.0,
-    "d11p": 1.0
+    "d1_3": 0.8,
+    "d4_10": 0.8,
+    "d11p": 0.8
   },
-  "classMultWhy": "Own price bands (below) anchored to Zen_M's sales.",
+  "classMultWhy": "Own price bands anchored to Zen_M's 0.5 sales, x0.8 because 1.0 cuts every radius by 30% (existing items too). The 0.8 is an estimate.",
   "affixLimits": {
     "prefix": 2,
     "suffix": 2
@@ -145,7 +145,7 @@
         "radius": 25
       },
       "priceMult": 1.0,
-      "confidence": "medium",
+      "confidence": "low",
       "buyer": "Max rolls sold 3-4x higher than mid rolls with the same mods (Zen_M)"
     },
     {
@@ -168,7 +168,7 @@
         "radius": 25
       },
       "priceMult": 1.3,
-      "confidence": "medium",
+      "confidence": "low",
       "buyer": "Double minion crit sold around 45 div (Zen_M)"
     }
   ],
@@ -255,5 +255,10 @@
     "Zen_M saw double crit chance (6% + 5%) listed at 25-28 div, far above crit chance + crit damage at similar rolls (7-8 div). The model treats both the same; calibration should check whether crit chance deserves a higher weight."
   ],
   "openAffixBonus": false,
-  "openAffixBonusWhy": "Buyers pay for the finished suffixes; an empty jewel slot adds little."
+  "openAffixBonusWhy": "Buyers pay for the finished suffixes; an empty jewel slot adds little.",
+  "patch10": [
+    "Radius of all radius jewels -30%, existing items included.",
+    "Ancient Potent Liquid Melancholy now gives Large (was Very Large) with 25% reduced small passive effect: Very Large gets harder to make.",
+    "14 new Time-Lost mods; the notes don't say whether notable crit chance lines are affected (1.0 patch notes)."
+  ]
 }

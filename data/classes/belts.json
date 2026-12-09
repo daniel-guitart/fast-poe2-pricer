@@ -88,6 +88,11 @@
     "#% increased Charm Effect Duration": {
       "pseudo": "utility",
       "side": "prefix"
+    },
+    "Flasks gain # charges per Second": {
+      "pseudo": "flaskCharges",
+      "side": "prefix",
+      "note": "New belt prefix in 1.0, top tier 0.56-0.62"
     }
   },
   "pseudo": {
@@ -119,6 +124,10 @@
     "utility": {
       "floor": 10,
       "cap": 40
+    },
+    "flaskCharges": {
+      "floor": 0.2,
+      "cap": 0.62
     }
   },
   "archetypes": [
@@ -143,11 +152,33 @@
         "chaosRes": 10,
         "attributes": 5,
         "armour": 5,
-        "utility": 5
+        "utility": 5,
+        "flaskCharges": 8
       },
       "priceMult": 1.0,
       "confidence": "medium",
       "buyer": "Everyone in the first days; life and resistances are all buyers check (Viking0071)"
+    },
+    {
+      "id": "flask",
+      "label": "Flask sustain belt",
+      "gate": {
+        "allOf": [
+          {
+            "pseudo": "flaskCharges",
+            "minValue": 0.4
+          }
+        ]
+      },
+      "weights": {
+        "flaskCharges": 40,
+        "life": 25,
+        "eleRes": 25,
+        "utility": 10
+      },
+      "priceMult": 0.8,
+      "confidence": "low",
+      "buyer": "Flask builds; GGG buffed flask investment in 1.0 (1.0 patch notes)"
     }
   ],
   "bases": {},
@@ -169,5 +200,8 @@
     "Life and resistances reach tier-15 quality at ilvl 71 (map tier 7).",
     "Essence-craft belts with life + one 30%+ resistance (Viking0071).",
     "Do not putrefy belts (Viking0071)."
+  ],
+  "patch10": [
+    "New flask charges per second prefix; implicit charm slots +1-2; up to 6 charm slots (1.0 patch notes)."
   ]
 }

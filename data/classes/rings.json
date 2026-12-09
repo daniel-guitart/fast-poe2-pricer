@@ -198,12 +198,14 @@
     },
     "pctEleDmg": {
       "floor": 8,
-      "cap": 30,
-      "agg": "max"
+      "cap": 40,
+      "agg": "max",
+      "note": "1.0: T1 35-40% (0.5: 27-30)"
     },
     "castSpeed": {
       "floor": 5,
-      "cap": 15
+      "cap": 24,
+      "note": "1.0: jewellery cast speed T1 21-24%"
     },
     "maxRes": {
       "floor": 0,
@@ -385,5 +387,8 @@
     "Tier 1 pickup slot (MisoxShiru).",
     "Key mods top out at ilvl 75 except T1 resistances (82).",
     "Putrefaction target #2 (Viking0071)."
+  ],
+  "patch10": [
+    "Ring % elemental/chaos damage T1 35-40%; jewellery cast speed T1 21-24% (1.0 patch notes)."
   ]
 }

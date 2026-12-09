@@ -101,6 +101,12 @@
       "pseudo": "attributes",
       "factor": 3,
       "side": "suffix"
+    },
+    "#% increased Critical Hit Chance": {
+      "pseudo": "critChance",
+      "side": "suffix",
+      "factor": 0.0758,
+      "note": "1.0 crit mods: increased local crit chance, T1 57-66%. x0.0758 maps 66% onto the old +5% scale so old and new items score alike (1.0 patch notes)"
     }
   },
   "pseudo": {
@@ -190,14 +196,14 @@
     "Crossbow": {
       "pseudo": {
         "flatPhys": {
-          "floor": 18,
-          "cap": 74.5,
-          "note": "avg; top (ilvl 75) 37-55 to 63-94"
+          "floor": 16.4,
+          "cap": 67.8,
+          "note": "1.0: two-hand added damage mods about 9% lower than 0.5 (37-55 to 63-94 avg 74.5 x0.91)"
         },
         "flatEle": {
-          "floor": 60,
-          "cap": 300,
-          "note": "sum of elemental avgs; top fire (ilvl 81) 135-156 to 205-236"
+          "floor": 55,
+          "cap": 273,
+          "note": "1.0: about 9% lower than 0.5"
         },
         "eleAttackPct": {
           "floor": 40,
@@ -215,14 +221,14 @@
     "Warstaff": {
       "pseudo": {
         "flatPhys": {
-          "floor": 18,
-          "cap": 74.5,
-          "note": "avg; top (ilvl 75) 37-55 to 63-94"
+          "floor": 16.4,
+          "cap": 67.8,
+          "note": "1.0: two-hand added damage mods about 9% lower than 0.5 (37-55 to 63-94 avg 74.5 x0.91)"
         },
         "flatEle": {
-          "floor": 60,
-          "cap": 300,
-          "note": "sum of elemental avgs; top fire (ilvl 81) 135-156 to 205-236"
+          "floor": 55,
+          "cap": 273,
+          "note": "1.0: about 9% lower than 0.5"
         },
         "eleAttackPct": {
           "floor": 40,
@@ -234,14 +240,14 @@
     "Talisman": {
       "pseudo": {
         "flatPhys": {
-          "floor": 18,
-          "cap": 74.5,
-          "note": "avg; top (ilvl 75) 37-55 to 63-94"
+          "floor": 16.4,
+          "cap": 67.8,
+          "note": "1.0: two-hand added damage mods about 9% lower than 0.5 (37-55 to 63-94 avg 74.5 x0.91)"
         },
         "flatEle": {
-          "floor": 60,
-          "cap": 300,
-          "note": "sum of elemental avgs; top fire (ilvl 81) 135-156 to 205-236"
+          "floor": 55,
+          "cap": 273,
+          "note": "1.0: about 9% lower than 0.5"
         },
         "eleAttackPct": {
           "floor": 40,
@@ -252,14 +258,14 @@
     "Two Hand Mace": {
       "pseudo": {
         "flatPhys": {
-          "floor": 18,
-          "cap": 74.5,
-          "note": "avg; top (ilvl 75) 37-55 to 63-94"
+          "floor": 16.4,
+          "cap": 67.8,
+          "note": "1.0: two-hand added damage mods about 9% lower than 0.5 (37-55 to 63-94 avg 74.5 x0.91)"
         },
         "flatEle": {
-          "floor": 60,
-          "cap": 300,
-          "note": "sum of elemental avgs; top fire (ilvl 81) 135-156 to 205-236"
+          "floor": 55,
+          "cap": 273,
+          "note": "1.0: about 9% lower than 0.5"
         },
         "eleAttackPct": {
           "floor": 40,
@@ -274,34 +280,34 @@
     "Two Hand Sword": {
       "pseudo": {
         "flatPhys": {
-          "floor": 18,
-          "cap": 74.5,
-          "note": "avg; top (ilvl 75) 37-55 to 63-94"
+          "floor": 16.4,
+          "cap": 67.8,
+          "note": "1.0: two-hand added damage mods about 9% lower than 0.5 (37-55 to 63-94 avg 74.5 x0.91)"
         },
         "flatEle": {
-          "floor": 60,
-          "cap": 300,
-          "note": "sum of elemental avgs; top fire (ilvl 81) 135-156 to 205-236"
+          "floor": 55,
+          "cap": 273,
+          "note": "1.0: about 9% lower than 0.5"
         },
         "eleAttackPct": {
           "floor": 40,
           "cap": 139
         }
       },
-      "confidence": "none",
-      "note": "poe2db shows placeholder data in 0.5; probably not obtainable"
+      "confidence": "low",
+      "note": "New in 1.0 (20+ bases); mod pool assumed like other two-handers until poe2db updates"
     },
     "Two Hand Axe": {
       "pseudo": {
         "flatPhys": {
-          "floor": 18,
-          "cap": 74.5,
-          "note": "avg; top (ilvl 75) 37-55 to 63-94"
+          "floor": 16.4,
+          "cap": 67.8,
+          "note": "1.0: two-hand added damage mods about 9% lower than 0.5 (37-55 to 63-94 avg 74.5 x0.91)"
         },
         "flatEle": {
-          "floor": 60,
-          "cap": 300,
-          "note": "sum of elemental avgs; top fire (ilvl 81) 135-156 to 205-236"
+          "floor": 55,
+          "cap": 273,
+          "note": "1.0: about 9% lower than 0.5"
         },
         "eleAttackPct": {
           "floor": 40,
@@ -360,12 +366,40 @@
       "note": "poe2db weights are all 1 in 0.5: not in the drop pool"
     },
     "Dagger": {
-      "confidence": "none",
-      "note": "probably not obtainable in 0.5"
+      "pseudo": {
+        "flatPhys": {
+          "floor": 12,
+          "cap": 52.5
+        },
+        "flatEle": {
+          "floor": 40,
+          "cap": 200
+        },
+        "levels": {
+          "floor": 0,
+          "cap": 4
+        }
+      },
+      "confidence": "low",
+      "note": "New in 1.0 (20+ bases); mod pool assumed like other one-handers until poe2db updates"
     },
     "One Hand Sword": {
-      "confidence": "none",
-      "note": "probably not obtainable in 0.5"
+      "pseudo": {
+        "flatPhys": {
+          "floor": 12,
+          "cap": 52.5
+        },
+        "flatEle": {
+          "floor": 40,
+          "cap": 200
+        },
+        "levels": {
+          "floor": 0,
+          "cap": 4
+        }
+      },
+      "confidence": "low",
+      "note": "New in 1.0 (20+ bases); mod pool assumed like other one-handers until poe2db updates"
     },
     "One Hand Axe": {
       "confidence": "none",
@@ -395,7 +429,7 @@
         "critChance": 12,
         "critDmg": 6,
         "levels": 10,
-        "accuracy": 2,
+        "accuracy": 0,
         "attributes": 3
       },
       "priceMult": 1.0,
@@ -416,21 +450,38 @@
       "weights": {
         "flatEle": 35,
         "attackSpeed": 15,
-        "eleAttackPct": 12,
+        "eleAttackPct": 6,
         "critChance": 12,
         "critDmg": 6,
         "levels": 15,
         "attributes": 5
       },
-      "priceMult": 1.0,
+      "priceMult": 0.8,
       "confidence": "medium",
-      "buyer": "Two high elemental flats + attack speed sells (Woolie)"
+      "buyer": "Two high elemental flats + attack speed sells (Woolie), but three physical rolls beat three elemental rolls of the same tier (XTheFarmerX)"
     }
   ],
   "bases": {
     "Gemini Bow": {
       "baseMult": 1.2,
       "note": "Implicit 50% surpassing chance for an extra arrow (MisoxShiru)"
+    },
+    "Dualstring Bow": {
+      "baseMult": 1.15,
+      "note": "Implicit 50% surpassing chance for an extra arrow (XTheFarmerX)"
+    },
+    "Twin Bow": {
+      "baseMult": 1.15,
+      "note": "Same implicit as Dualstring Bow with higher base damage (XTheFarmerX)"
+    },
+    "Gemini Crossbow": {
+      "note": "1.0: implicit now 'Rain skills fire an additional projectile' (was extra bolt); existing items keep the old implicit"
+    },
+    "Bleak Crossbow": {
+      "note": "1.0: implicit now 'Loads an additional bolt'"
+    },
+    "Desolate Crossbow": {
+      "note": "1.0: implicit now 'Loads an additional bolt'"
     }
   },
   "whiteBases": {
@@ -447,6 +498,13 @@
   "guideNotes": [
     "Martial weapons need ilvl 82 for top % physical; near-max flat damage at ilvl 75.",
     "Do not putrefy weapons (Viking0071).",
-    "Future upgrade: score on DPS. EE2 already computes weapon DPS (ParsedItem weaponPHYSICAL, weaponELEMENTAL, weaponAS, weaponCRIT)."
+    "Future upgrade: score on DPS. EE2 already computes weapon DPS (ParsedItem weaponPHYSICAL, weaponELEMENTAL, weaponAS, weaponCRIT).",
+    "Prefixes first: suffixes (+levels, attack speed, crit) only add value once the damage prefixes are good (XTheFarmerX)"
+  ],
+  "patch10": [
+    "Crit chance mods became % increased local crit chance (T1 57-66%); both old and new lines are read.",
+    "Two-handers deal about 1.3x a one-hander (was 1.4x); two-hand added damage mods about 9% lower (caps lowered).",
+    "18 new weapon suffixes; many base attack speeds, crit chances and damages changed; not yet in this file.",
+    "Swords and Daggers are new and obtainable; Traps are a new item class with no class file yet (1.0 patch notes)."
   ]
 }

@@ -4,7 +4,10 @@
   "label": "Shields and bucklers",
   "ee2Categories": [
     "Shield",
-    "Buckler"
+    "Buckler",
+    "Tower Shield",
+    "Crest Shield",
+    "Targe"
   ],
   "classMult": {
     "d1_3": 0.6,
@@ -258,5 +261,8 @@
   "guideNotes": [
     "Not covered in detail by the videos; MisoxShiru: bigger defence number = better at ilvl 65+.",
     "Max resistance mods are the premium suffixes (poe2db weights 125-250)."
+  ],
+  "patch10": [
+    "Shields split into Tower Shields, Crest Shields and Targes (plus Bucklers). The extra category names are guesses at how EE2 will label them (1.0 patch notes)."
   ]
 }

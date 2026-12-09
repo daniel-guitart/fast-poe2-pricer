@@ -148,7 +148,8 @@
     },
     "life": {
       "floor": 60,
-      "cap": 214
+      "cap": 250,
+      "note": "1.0: T1 225-250 (0.5: 200-214)"
     },
     "mana": {
       "floor": 50,
@@ -252,6 +253,10 @@
   },
   "guideNotes": [
     "Extra defence and resistance tiers at map tier 7 (Viking0071).",
-    "Putrefaction target #3 (Viking0071)."
+    "Putrefaction target #3 (Viking0071).",
+    "Best prefixes: solo flat defence + solo % defence (they multiply) + life; body armours cannot roll rarity (XTheFarmerX)"
+  ],
+  "patch10": [
+    "Body armour T1 life 225-250 (1.0 patch notes)."
   ]
 }

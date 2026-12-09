@@ -1722,6 +1722,23 @@
    ]
   }
  },
+ "Flasks gain # charges per Second": {
+  "ee2Id": "generate_x_charges_for_any_flask_per_minute",
+  "tradeIds": {
+   "explicit": [
+    "explicit.stat_731781020"
+   ],
+   "implicit": [
+    "implicit.stat_731781020"
+   ],
+   "rune": [
+    "rune.stat_731781020"
+   ],
+   "crafted": [
+    "crafted.stat_731781020"
+   ]
+  }
+ },
  "Gain #% of Damage as Extra Cold Damage": {
   "ee2Id": "non_skill_base_all_damage_%_to_gain_as_cold",
   "tradeIds": {

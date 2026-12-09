@@ -13,10 +13,10 @@
    d1_3: 6 div | d4_10: 2.5 div | d11p: 225 ex
 == Life/res amulet [Amulet, rare, ilvl 70]
    scores {'defense': 29.0}  open affixes 2
-   d1_3: 25 ex | d4_10: 10 ex | d11p: 3 ex
+   d1_3: 18 ex | d4_10: 6 ex | d11p: 2 ex
 == Life + double res belt [Belt, rare, ilvl 72]
-   scores {'lifeRes': 56.0}  open affixes 3
-   d1_3: 6 div | d4_10: 175 ex | d11p: 30 ex
+   scores {'lifeRes': 51.9}  open affixes 3
+   d1_3: 4 div | d4_10: 110 ex | d11p: 18 ex
 == White Heavy Belt [Belt, normal, ilvl 40]
    note: Chance bases for Headhunter (Heavy) and Mageblood (Utility): always pick up (MisoxShiru). Price is a guess; check trade.
    d1_3: 6 ex | d4_10: 6 ex | d11p: 5 ex
@@ -30,36 +30,36 @@
    scores {'noMoveSpeed': 49.0}  open affixes 2
    d1_3: 60 ex | d4_10: 20 ex | d11p: 6 ex
 == Attack gloves [Gloves, rare, ilvl 77]
-   scores {'attack': 40.1}  open affixes 2
-   d1_3: 175 ex | d4_10: 50 ex | d11p: 20 ex
+   scores {'attack': 38.9}  open affixes 2
+   d1_3: 150 ex | d4_10: 50 ex | d11p: 18 ex
 == +2 minion helmet [Helmet, rare, ilvl 68]
    scores {'minion': 58.4, 'defense': 32.4}  open affixes 2
    d1_3: 4.25 div | d4_10: 250 ex | d11p: 125 ex
 == Life/res chest [Body Armour, rare, ilvl 81]
-   scores {'defense': 58.1}  open affixes 1
-   d1_3: 5 div | d4_10: 2 div | d11p: 150 ex
+   scores {'defense': 52.2}  open affixes 1
+   d1_3: 3 div | d4_10: 175 ex | d11p: 80 ex
 == Max-res shield [Shield, rare, ilvl 82]
    scores {'defense': 46.8}  open affixes 2
    d1_3: 150 ex | d4_10: 60 ex | d11p: 18 ex
 == Caster focus [Focus, rare, ilvl 74]
-   scores {'caster': 49.2}  open affixes 2
-   d1_3: 150 ex | d4_10: 60 ex | d11p: 25 ex
+   scores {'caster': 50.3}  open affixes 2
+   d1_3: 175 ex | d4_10: 70 ex | d11p: 30 ex
 == Bow quiver [Quiver, rare, ilvl 76]
-   scores {'bow': 46.4}  open affixes 2
-   d1_3: 175 ex | d4_10: 70 ex | d11p: 20 ex
+   scores {'bow': 56.6}  open affixes 2
+   d1_3: 3.5 div | d4_10: 200 ex | d11p: 90 ex
 == Physical bow [Bow, rare, ilvl 82]
-   scores {'physical': 48.8}  open affixes 1
-   d1_3: 3.25 div | d4_10: 200 ex | d11p: 90 ex
+   scores {'physical': 49.7}  open affixes 1
+   d1_3: 3.25 div | d4_10: 225 ex | d11p: 90 ex
 == Elemental crossbow [Crossbow, rare, ilvl 80]
-   scores {'elemental': 37.1}  open affixes 3
-   d1_3: 175 ex | d4_10: 70 ex | d11p: 25 ex
+   scores {'elemental': 41.8}  open affixes 3
+   d1_3: 225 ex | d4_10: 100 ex | d11p: 35 ex
 == Mediocre two-hand mace [Two Hand Mace, rare, ilvl 70]
    scores {}  open affixes None
    note: no archetype gate passed (missing the slot's key mod)
    d1_3: vendor | d4_10: vendor | d11p: vendor
 == +5 cold wand [Wand, rare, ilvl 81]
-   scores {'caster': 53.2}  open affixes 3
-   d1_3: 7 div | d4_10: 3 div | d11p: 225 ex
+   scores {'caster': 55.6}  open affixes 3
+   d1_3: CHECK TRADE (estimate 11 div) | d4_10: 3.75 div | d11p: 2 div
 == Staff +1 with big damage (Woolie's example) [Staff, rare, ilvl 70]
    scores {}  open affixes None
    note: no archetype gate passed (missing the slot's key mod)
@@ -69,14 +69,20 @@
    d1_3: 5 div | d4_10: 4 div | d11p: 2.75 div
 == Time-Lost Sapphire, very large, crit pair, max rolls [Jewel, rare, ilvl 80]
    scores {'crit': 100.0}  open affixes 1
-   d1_3: CHECK TRADE (estimate 35 div) | d4_10: CHECK TRADE (estimate 30 div) | d11p: CHECK TRADE (estimate 25 div)
+   d1_3: CHECK TRADE (estimate 28 div) | d4_10: CHECK TRADE (estimate 24 div) | d11p: CHECK TRADE (estimate 20 div)
 == Time-Lost Sapphire, very large, crit pair, mid rolls [Jewel, rare, ilvl 80]
    scores {'crit': 58.8}  open affixes 1
-   d1_3: CHECK TRADE (estimate 11 div) | d4_10: 7 div | d11p: 5 div
+   d1_3: 7 div | d4_10: 6 div | d11p: 4.5 div
 == Time-Lost Sapphire, medium radius [Jewel, rare, ilvl 80]
    scores {}  open affixes None
    note: no archetype gate passed (missing the slot's key mod)
    d1_3: vendor | d4_10: vendor | d11p: vendor
+== 1.0 bow with the new crit line [Bow, rare, ilvl 82]
+   scores {'physical': 42.8}  open affixes 2
+   d1_3: 2.5 div | d4_10: 150 ex | d11p: 60 ex
+== 1.0 wand, +4 cold (prefix) + spell damage [Wand, rare, ilvl 81]
+   scores {'caster': 50.8}  open affixes 3
+   d1_3: 5 div | d4_10: 2 div | d11p: 140 ex
 == Unidentified ring [Ring, rare, ilvl 80]
    note: unidentified
    d1_3: IDENTIFY FIRST | d4_10: IDENTIFY FIRST | d11p: IDENTIFY FIRST

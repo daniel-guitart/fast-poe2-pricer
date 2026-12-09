@@ -19,29 +19,29 @@
   "stats": {
     "# to Level of all Spell Skills": {
       "pseudo": "spellLevels",
-      "side": "suffix",
+      "side": "prefix",
       "factor": 1.15,
-      "note": "all spells beats one element"
+      "note": "All spells beats one element. 1.0: + levels are prefixes (1.0 patch notes)"
     },
     "# to Level of all Fire Spell Skills": {
       "pseudo": "spellLevels",
-      "side": "suffix"
+      "side": "prefix"
     },
     "# to Level of all Cold Spell Skills": {
       "pseudo": "spellLevels",
-      "side": "suffix"
+      "side": "prefix"
     },
     "# to Level of all Lightning Spell Skills": {
       "pseudo": "spellLevels",
-      "side": "suffix"
+      "side": "prefix"
     },
     "# to Level of all Chaos Spell Skills": {
       "pseudo": "spellLevels",
-      "side": "suffix"
+      "side": "prefix"
     },
     "# to Level of all Physical Spell Skills": {
       "pseudo": "spellLevels",
-      "side": "suffix"
+      "side": "prefix"
     },
     "#% increased Spell Damage": {
       "pseudo": "spellDmg",
@@ -99,9 +99,9 @@
   "pseudo": {
     "spellLevels": {
       "floor": 1,
-      "cap": 5,
+      "cap": 4,
       "agg": "max",
-      "note": "wand: +4 all spells (ilvl 78), +5 one element (ilvl 81)"
+      "note": "1.0: wand +3 all spells, +4 one type (0.5 items can show up to +5; they score 1.0)"
     },
     "spellDmg": {
       "floor": 45,
@@ -109,8 +109,9 @@
       "agg": "max"
     },
     "castSpeed": {
-      "floor": 12,
-      "cap": 35
+      "floor": 10,
+      "cap": 30,
+      "note": "1.0: wand T1 28-30%"
     },
     "spellCrit": {
       "floor": 30,
@@ -139,9 +140,9 @@
       "pseudo": {
         "spellLevels": {
           "floor": 1,
-          "cap": 7,
+          "cap": 5,
           "agg": "max",
-          "note": "staff: +5-6 all spells (78), +7 one element (81)"
+          "note": "1.0: staff +4 all spells, +5 one type"
         },
         "spellDmg": {
           "floor": 90,
@@ -149,8 +150,9 @@
           "agg": "max"
         },
         "castSpeed": {
-          "floor": 20,
-          "cap": 52
+          "floor": 18,
+          "cap": 48,
+          "note": "1.0: staff T1 43-48%"
         },
         "spellCrit": {
           "floor": 40,
@@ -180,10 +182,6 @@
         "anyOf": [
           {
             "pseudo": "spellLevels",
-            "minQ": 0.4
-          },
-          {
-            "pseudo": "spellDmg",
             "minQ": 0.5
           }
         ]
@@ -198,18 +196,18 @@
         "attributes": 4
       },
       "priceMult": 1.0,
-      "confidence": "medium",
-      "buyer": "Spell builds; +1 vs +6 on a staff is a huge price gap (Woolie)"
+      "confidence": "low",
+      "buyer": "Spell builds. + levels are mandatory (XTheFarmerX). Gate: wand +3 or more, staff +3 or more. In 1.0 levels and damage share the 3 prefix slots"
     }
   ],
   "bases": {
     "Dueling Wand": {
       "baseMult": 1.3,
-      "note": "Neutral base (rolls every element) + Spellslinger (MisoxShiru)"
+      "note": "Neutral base (rolls every element) + Spellslinger; clearly the best wand (MisoxShiru, XTheFarmerX)"
     },
     "Chiming Staff": {
-      "baseMult": 1.3,
-      "note": "Neutral base + Sigil of Power, wanted even as a swap (MisoxShiru)"
+      "baseMult": 1.15,
+      "note": "Neutral base + Sigil of Power (MisoxShiru). XTheFarmerX: staff bases matter little because the skill can be weapon-swapped, so kept modest"
     },
     "Reaping Staff": {
       "baseMult": 1.1,
@@ -233,5 +231,10 @@
   "guideNotes": [
     "Required level comes from the granted skill, not the 65+ rule (MisoxShiru).",
     "Perfect Essence of Sorcery only on bases that already rolled high damage (Viking0071)."
+  ],
+  "patch10": [
+    "+ levels moved to prefixes and capped: staff +4 all / +5 type, wand +3 / +4 (1.0 patch notes).",
+    "Increased spell/element damage prefixes become 'more damage' of a type with lower, unfinished values; their stat text will change, so add the new lines after launch and re-run tools/validate_refs.py.",
+    "New staff, wand and focus suffixes coming; not yet in this file."
   ]
 }
